@@ -13,7 +13,6 @@
       --ink: #18191C;
       --muted: #66635D;
       --gold: #9B784E;
-      --sage: #6F8170;
       --line: #E8E4DC;
     }
     @media (prefers-color-scheme: dark) {
@@ -24,7 +23,6 @@
         --ink: #F2F0EC;
         --muted: #9A968F;
         --gold: #C9A877;
-        --sage: #8FA08C;
         --line: #2C2D31;
       }
     }
@@ -56,7 +54,6 @@
       text-transform: uppercase;
       color: var(--gold);
     }
-    .eyebrow.answered { color: var(--sage); }
     .chip {
       font-size: 12px;
       font-weight: 600;
@@ -75,28 +72,6 @@
       letter-spacing: -0.01em;
     }
     .notes { font-size: 16px; color: var(--muted); white-space: pre-wrap; margin: 0 0 16px; }
-    .praise {
-      background: rgba(111, 129, 112, 0.12);
-      border-left: 3px solid var(--sage);
-      border-radius: 10px;
-      padding: 12px 14px;
-      margin: 16px 0;
-    }
-    .praise-label {
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--sage);
-      margin-bottom: 4px;
-    }
-    .praise-text {
-      font-family: Georgia, "New York", serif;
-      font-size: 15px;
-      color: var(--ink);
-      white-space: pre-wrap;
-      margin: 0;
-    }
     .scripture {
       font-family: Georgia, "New York", serif;
       font-size: 15px;
@@ -158,16 +133,12 @@
 
     <section id="prayer-card" class="card hidden">
       <div class="eyebrow-row">
-        <span id="eyebrow" class="eyebrow">PRAYER REQUEST</span>
+        <span class="eyebrow">PRAYER REQUEST</span>
         <span id="category" class="chip hidden"></span>
       </div>
       <p id="from" class="from hidden"></p>
       <h1 id="title"></h1>
       <p id="notes" class="notes hidden"></p>
-      <div id="praise-box" class="praise hidden">
-        <div class="praise-label">Praise</div>
-        <p id="praise" class="praise-text"></p>
-      </div>
       <p id="scripture" class="scripture hidden"></p>
 
       <div class="actions">
@@ -185,7 +156,7 @@
       <span class="eyebrow">PRAY TOGETHER</span>
       <h1 style="margin-top:12px">Share prayer requests with friends</h1>
       <p class="notes">
-        Daily Portion lets you share a prayer request or answered praise over Messages, WhatsApp, or email —
+        Daily Portion lets you share a prayer request over Messages, WhatsApp, or email —
         completely privately, with no accounts or feeds.
       </p>
       <div class="actions">
@@ -229,17 +200,11 @@
       var scripture = clean(params.get("s"), 80);
       var catKey = clean(params.get("c"), 32).toLowerCase();
       var category = CATEGORIES[catKey] || "";
-      var answered = params.get("a") === "1" || (params.get("a") || "").toLowerCase() === "true";
-      var praise = answered ? clean(params.get("p"), 600) : "";
 
       var card = document.getElementById("prayer-card");
       card.classList.remove("hidden");
 
-      var eyebrow = document.getElementById("eyebrow");
-      eyebrow.textContent = answered ? "ANSWERED PRAYER" : "PRAYER REQUEST";
-      if (answered) eyebrow.classList.add("answered");
-
-      document.title = (answered ? "Answered Prayer: " : "Prayer Request: ") + title + " — Daily Portion";
+      document.title = "Prayer Request: " + title + " — Daily Portion";
       document.getElementById("title").textContent = title;
 
       if (category) {
@@ -257,10 +222,6 @@
         notesEl.textContent = notes;
         notesEl.classList.remove("hidden");
       }
-      if (praise) {
-        document.getElementById("praise").textContent = praise;
-        document.getElementById("praise-box").classList.remove("hidden");
-      }
       if (scripture) {
         var scEl = document.getElementById("scripture");
         scEl.textContent = "— " + scripture;
@@ -273,21 +234,15 @@
       if (from) appParams.set("f", from);
       if (scripture) appParams.set("s", scripture);
       if (catKey && CATEGORIES[catKey]) appParams.set("c", catKey);
-      if (answered) appParams.set("a", "1");
-      if (praise) appParams.set("p", praise);
 
       var appLink = document.getElementById("open-app");
       appLink.href = "dailyportion://pray?" + appParams.toString();
 
       var plainLines = [];
-      plainLines.push((answered ? "Answered Prayer" : "Prayer Request") + (from ? " from " + from : ""));
+      plainLines.push("Prayer Request" + (from ? " from " + from : ""));
       plainLines.push("");
       plainLines.push(title);
       if (notes) plainLines.push(notes);
-      if (praise) {
-        plainLines.push("");
-        plainLines.push("Praise: " + praise);
-      }
       if (scripture) plainLines.push("— " + scripture);
       var plainText = plainLines.join("\n");
 
