@@ -1,0 +1,7059 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-01T09:49:23Z",
+ "plans": [
+  {
+   "id": "john",
+   "category": "gospels",
+   "title": "The Gospel of John",
+   "summary": "Meet Jesus, one chapter a day.",
+   "colors": [
+    "2E3A4B",
+    "8A6F4E"
+   ],
+   "days": [
+    [
+     "JHN 1"
+    ],
+    [
+     "JHN 2"
+    ],
+    [
+     "JHN 3"
+    ],
+    [
+     "JHN 4"
+    ],
+    [
+     "JHN 5"
+    ],
+    [
+     "JHN 6"
+    ],
+    [
+     "JHN 7"
+    ],
+    [
+     "JHN 8"
+    ],
+    [
+     "JHN 9"
+    ],
+    [
+     "JHN 10"
+    ],
+    [
+     "JHN 11"
+    ],
+    [
+     "JHN 12"
+    ],
+    [
+     "JHN 13"
+    ],
+    [
+     "JHN 14"
+    ],
+    [
+     "JHN 15"
+    ],
+    [
+     "JHN 16"
+    ],
+    [
+     "JHN 17"
+    ],
+    [
+     "JHN 18"
+    ],
+    [
+     "JHN 19"
+    ],
+    [
+     "JHN 20"
+    ],
+    [
+     "JHN 21"
+    ]
+   ]
+  },
+  {
+   "id": "hard-days",
+   "category": "seasons",
+   "title": "Psalms for Hard Days",
+   "summary": "Seven psalms to pray when it is heavy.",
+   "colors": [
+    "3C4A3F",
+    "8FA08C"
+   ],
+   "days": [
+    [
+     "PSA 23"
+    ],
+    [
+     "PSA 27"
+    ],
+    [
+     "PSA 34"
+    ],
+    [
+     "PSA 42"
+    ],
+    [
+     "PSA 46"
+    ],
+    [
+     "PSA 91"
+    ],
+    [
+     "PSA 121"
+    ]
+   ]
+  },
+  {
+   "id": "anxious",
+   "category": "seasons",
+   "title": "Peace for an Anxious Mind",
+   "summary": "Five days of handing your worries to God.",
+   "colors": [
+    "3D3F5C",
+    "8193A6"
+   ],
+   "days": [
+    [
+     "PHP 4:4-9"
+    ],
+    [
+     "MAT 6:25-34"
+    ],
+    [
+     "1PE 5:6-11"
+    ],
+    [
+     "JHN 14:1-27"
+    ],
+    [
+     "ISA 26:3-4",
+     "PSA 131"
+    ]
+   ]
+  },
+  {
+   "id": "sermon",
+   "category": "gospels",
+   "title": "The Sermon on the Mount",
+   "summary": "Jesus' most famous teaching in three days.",
+   "colors": [
+    "5A4632",
+    "C4A47C"
+   ],
+   "days": [
+    [
+     "MAT 5"
+    ],
+    [
+     "MAT 6"
+    ],
+    [
+     "MAT 7"
+    ]
+   ]
+  },
+  {
+   "id": "heavy",
+   "category": "seasons",
+   "title": "When Life Is Heavy",
+   "summary": "Honest hope for seasons of grief and strain.",
+   "colors": [
+    "2F3437",
+    "6F7C85"
+   ],
+   "days": [
+    [
+     "PSA 42"
+    ],
+    [
+     "LAM 3:19-33"
+    ],
+    [
+     "2CO 4:7-18"
+    ],
+    [
+     "ROM 8:18-39"
+    ],
+    [
+     "ISA 40:27-31"
+    ]
+   ]
+  },
+  {
+   "id": "rest",
+   "category": "seasons",
+   "title": "Rest",
+   "summary": "Sabbath and the rest God gives.",
+   "colors": [
+    "344955",
+    "B8C4C9"
+   ],
+   "days": [
+    [
+     "GEN 2:1-3",
+     "EXO 20:8-11"
+    ],
+    [
+     "MRK 2:23-28"
+    ],
+    [
+     "MAT 11:25-30"
+    ],
+    [
+     "HEB 4:1-11"
+    ],
+    [
+     "PSA 62"
+    ]
+   ]
+  },
+  {
+   "id": "pray",
+   "category": "seasons",
+   "title": "Learning to Pray",
+   "summary": "How Jesus taught his friends to pray.",
+   "colors": [
+    "4A3B4F",
+    "A38FA8"
+   ],
+   "days": [
+    [
+     "MAT 6:5-15"
+    ],
+    [
+     "LUK 11:1-13"
+    ],
+    [
+     "PSA 145"
+    ],
+    [
+     "JHN 17"
+    ],
+    [
+     "EPH 3:14-21"
+    ]
+   ]
+  },
+  {
+   "id": "mark",
+   "category": "gospels",
+   "title": "The Gospel of Mark",
+   "summary": "The shortest gospel, a chapter a day.",
+   "colors": [
+    "4B3A2E",
+    "B87558"
+   ],
+   "days": [
+    [
+     "MRK 1"
+    ],
+    [
+     "MRK 2"
+    ],
+    [
+     "MRK 3"
+    ],
+    [
+     "MRK 4"
+    ],
+    [
+     "MRK 5"
+    ],
+    [
+     "MRK 6"
+    ],
+    [
+     "MRK 7"
+    ],
+    [
+     "MRK 8"
+    ],
+    [
+     "MRK 9"
+    ],
+    [
+     "MRK 10"
+    ],
+    [
+     "MRK 11"
+    ],
+    [
+     "MRK 12"
+    ],
+    [
+     "MRK 13"
+    ],
+    [
+     "MRK 14"
+    ],
+    [
+     "MRK 15"
+    ],
+    [
+     "MRK 16"
+    ]
+   ]
+  },
+  {
+   "id": "proverbs",
+   "category": "books",
+   "title": "Proverbs in a Month",
+   "summary": "A chapter of wisdom for every day.",
+   "colors": [
+    "50462B",
+    "C9A85C"
+   ],
+   "days": [
+    [
+     "PRO 1"
+    ],
+    [
+     "PRO 2"
+    ],
+    [
+     "PRO 3"
+    ],
+    [
+     "PRO 4"
+    ],
+    [
+     "PRO 5"
+    ],
+    [
+     "PRO 6"
+    ],
+    [
+     "PRO 7"
+    ],
+    [
+     "PRO 8"
+    ],
+    [
+     "PRO 9"
+    ],
+    [
+     "PRO 10"
+    ],
+    [
+     "PRO 11"
+    ],
+    [
+     "PRO 12"
+    ],
+    [
+     "PRO 13"
+    ],
+    [
+     "PRO 14"
+    ],
+    [
+     "PRO 15"
+    ],
+    [
+     "PRO 16"
+    ],
+    [
+     "PRO 17"
+    ],
+    [
+     "PRO 18"
+    ],
+    [
+     "PRO 19"
+    ],
+    [
+     "PRO 20"
+    ],
+    [
+     "PRO 21"
+    ],
+    [
+     "PRO 22"
+    ],
+    [
+     "PRO 23"
+    ],
+    [
+     "PRO 24"
+    ],
+    [
+     "PRO 25"
+    ],
+    [
+     "PRO 26"
+    ],
+    [
+     "PRO 27"
+    ],
+    [
+     "PRO 28"
+    ],
+    [
+     "PRO 29"
+    ],
+    [
+     "PRO 30"
+    ],
+    [
+     "PRO 31"
+    ]
+   ]
+  },
+  {
+   "id": "romans",
+   "category": "books",
+   "title": "Romans",
+   "summary": "The gospel explained, chapter by chapter.",
+   "colors": [
+    "2E2F3E",
+    "6F6E8F"
+   ],
+   "days": [
+    [
+     "ROM 1"
+    ],
+    [
+     "ROM 2"
+    ],
+    [
+     "ROM 3"
+    ],
+    [
+     "ROM 4"
+    ],
+    [
+     "ROM 5"
+    ],
+    [
+     "ROM 6"
+    ],
+    [
+     "ROM 7"
+    ],
+    [
+     "ROM 8"
+    ],
+    [
+     "ROM 9"
+    ],
+    [
+     "ROM 10"
+    ],
+    [
+     "ROM 11"
+    ],
+    [
+     "ROM 12"
+    ],
+    [
+     "ROM 13"
+    ],
+    [
+     "ROM 14"
+    ],
+    [
+     "ROM 15"
+    ],
+    [
+     "ROM 16"
+    ]
+   ]
+  },
+  {
+   "id": "beginnings",
+   "category": "books",
+   "title": "In the Beginning",
+   "summary": "Genesis 1\u201311: creation, fall and promise.",
+   "colors": [
+    "2D4038",
+    "7FA08B"
+   ],
+   "days": [
+    [
+     "GEN 1"
+    ],
+    [
+     "GEN 2"
+    ],
+    [
+     "GEN 3"
+    ],
+    [
+     "GEN 4"
+    ],
+    [
+     "GEN 5"
+    ],
+    [
+     "GEN 6"
+    ],
+    [
+     "GEN 7"
+    ],
+    [
+     "GEN 8"
+    ],
+    [
+     "GEN 9"
+    ],
+    [
+     "GEN 10"
+    ],
+    [
+     "GEN 11"
+    ]
+   ]
+  },
+  {
+   "id": "bible-year",
+   "category": "whole-bible",
+   "title": "Bible in a Year",
+   "summary": "Every book from Genesis to Revelation across 365 unhurried days.",
+   "colors": [
+    "2C3531",
+    "9B784E"
+   ],
+   "days": [
+    [
+     "GEN 1",
+     "GEN 2",
+     "GEN 3"
+    ],
+    [
+     "GEN 4",
+     "GEN 5",
+     "GEN 6"
+    ],
+    [
+     "GEN 7",
+     "GEN 8",
+     "GEN 9"
+    ],
+    [
+     "GEN 10",
+     "GEN 11",
+     "GEN 12",
+     "GEN 13"
+    ],
+    [
+     "GEN 14",
+     "GEN 15",
+     "GEN 16"
+    ],
+    [
+     "GEN 17",
+     "GEN 18",
+     "GEN 19"
+    ],
+    [
+     "GEN 20",
+     "GEN 21",
+     "GEN 22"
+    ],
+    [
+     "GEN 23",
+     "GEN 24",
+     "GEN 25",
+     "GEN 26"
+    ],
+    [
+     "GEN 27",
+     "GEN 28",
+     "GEN 29"
+    ],
+    [
+     "GEN 30",
+     "GEN 31",
+     "GEN 32"
+    ],
+    [
+     "GEN 33",
+     "GEN 34",
+     "GEN 35"
+    ],
+    [
+     "GEN 36",
+     "GEN 37",
+     "GEN 38",
+     "GEN 39"
+    ],
+    [
+     "GEN 40",
+     "GEN 41",
+     "GEN 42"
+    ],
+    [
+     "GEN 43",
+     "GEN 44",
+     "GEN 45"
+    ],
+    [
+     "GEN 46",
+     "GEN 47",
+     "GEN 48"
+    ],
+    [
+     "GEN 49",
+     "GEN 50",
+     "EXO 1",
+     "EXO 2"
+    ],
+    [
+     "EXO 3",
+     "EXO 4",
+     "EXO 5"
+    ],
+    [
+     "EXO 6",
+     "EXO 7",
+     "EXO 8"
+    ],
+    [
+     "EXO 9",
+     "EXO 10",
+     "EXO 11"
+    ],
+    [
+     "EXO 12",
+     "EXO 13",
+     "EXO 14",
+     "EXO 15"
+    ],
+    [
+     "EXO 16",
+     "EXO 17",
+     "EXO 18"
+    ],
+    [
+     "EXO 19",
+     "EXO 20",
+     "EXO 21"
+    ],
+    [
+     "EXO 22",
+     "EXO 23",
+     "EXO 24"
+    ],
+    [
+     "EXO 25",
+     "EXO 26",
+     "EXO 27",
+     "EXO 28"
+    ],
+    [
+     "EXO 29",
+     "EXO 30",
+     "EXO 31"
+    ],
+    [
+     "EXO 32",
+     "EXO 33",
+     "EXO 34"
+    ],
+    [
+     "EXO 35",
+     "EXO 36",
+     "EXO 37"
+    ],
+    [
+     "EXO 38",
+     "EXO 39",
+     "EXO 40",
+     "LEV 1"
+    ],
+    [
+     "LEV 2",
+     "LEV 3",
+     "LEV 4"
+    ],
+    [
+     "LEV 5",
+     "LEV 6",
+     "LEV 7"
+    ],
+    [
+     "LEV 8",
+     "LEV 9",
+     "LEV 10"
+    ],
+    [
+     "LEV 11",
+     "LEV 12",
+     "LEV 13",
+     "LEV 14"
+    ],
+    [
+     "LEV 15",
+     "LEV 16",
+     "LEV 17"
+    ],
+    [
+     "LEV 18",
+     "LEV 19",
+     "LEV 20"
+    ],
+    [
+     "LEV 21",
+     "LEV 22",
+     "LEV 23",
+     "LEV 24"
+    ],
+    [
+     "LEV 25",
+     "LEV 26",
+     "LEV 27"
+    ],
+    [
+     "NUM 1",
+     "NUM 2",
+     "NUM 3"
+    ],
+    [
+     "NUM 4",
+     "NUM 5",
+     "NUM 6"
+    ],
+    [
+     "NUM 7",
+     "NUM 8",
+     "NUM 9",
+     "NUM 10"
+    ],
+    [
+     "NUM 11",
+     "NUM 12",
+     "NUM 13"
+    ],
+    [
+     "NUM 14",
+     "NUM 15",
+     "NUM 16"
+    ],
+    [
+     "NUM 17",
+     "NUM 18",
+     "NUM 19"
+    ],
+    [
+     "NUM 20",
+     "NUM 21",
+     "NUM 22",
+     "NUM 23"
+    ],
+    [
+     "NUM 24",
+     "NUM 25",
+     "NUM 26"
+    ],
+    [
+     "NUM 27",
+     "NUM 28",
+     "NUM 29"
+    ],
+    [
+     "NUM 30",
+     "NUM 31",
+     "NUM 32"
+    ],
+    [
+     "NUM 33",
+     "NUM 34",
+     "NUM 35",
+     "NUM 36"
+    ],
+    [
+     "DEU 1",
+     "DEU 2",
+     "DEU 3"
+    ],
+    [
+     "DEU 4",
+     "DEU 5",
+     "DEU 6"
+    ],
+    [
+     "DEU 7",
+     "DEU 8",
+     "DEU 9"
+    ],
+    [
+     "DEU 10",
+     "DEU 11",
+     "DEU 12",
+     "DEU 13"
+    ],
+    [
+     "DEU 14",
+     "DEU 15",
+     "DEU 16"
+    ],
+    [
+     "DEU 17",
+     "DEU 18",
+     "DEU 19"
+    ],
+    [
+     "DEU 20",
+     "DEU 21",
+     "DEU 22"
+    ],
+    [
+     "DEU 23",
+     "DEU 24",
+     "DEU 25",
+     "DEU 26"
+    ],
+    [
+     "DEU 27",
+     "DEU 28",
+     "DEU 29"
+    ],
+    [
+     "DEU 30",
+     "DEU 31",
+     "DEU 32"
+    ],
+    [
+     "DEU 33",
+     "DEU 34",
+     "JOS 1"
+    ],
+    [
+     "JOS 2",
+     "JOS 3",
+     "JOS 4",
+     "JOS 5"
+    ],
+    [
+     "JOS 6",
+     "JOS 7",
+     "JOS 8"
+    ],
+    [
+     "JOS 9",
+     "JOS 10",
+     "JOS 11"
+    ],
+    [
+     "JOS 12",
+     "JOS 13",
+     "JOS 14"
+    ],
+    [
+     "JOS 15",
+     "JOS 16",
+     "JOS 17",
+     "JOS 18"
+    ],
+    [
+     "JOS 19",
+     "JOS 20",
+     "JOS 21"
+    ],
+    [
+     "JOS 22",
+     "JOS 23",
+     "JOS 24"
+    ],
+    [
+     "JDG 1",
+     "JDG 2",
+     "JDG 3"
+    ],
+    [
+     "JDG 4",
+     "JDG 5",
+     "JDG 6",
+     "JDG 7"
+    ],
+    [
+     "JDG 8",
+     "JDG 9",
+     "JDG 10"
+    ],
+    [
+     "JDG 11",
+     "JDG 12",
+     "JDG 13"
+    ],
+    [
+     "JDG 14",
+     "JDG 15",
+     "JDG 16",
+     "JDG 17"
+    ],
+    [
+     "JDG 18",
+     "JDG 19",
+     "JDG 20"
+    ],
+    [
+     "JDG 21",
+     "RUT 1",
+     "RUT 2"
+    ],
+    [
+     "RUT 3",
+     "RUT 4",
+     "1SA 1"
+    ],
+    [
+     "1SA 2",
+     "1SA 3",
+     "1SA 4",
+     "1SA 5"
+    ],
+    [
+     "1SA 6",
+     "1SA 7",
+     "1SA 8"
+    ],
+    [
+     "1SA 9",
+     "1SA 10",
+     "1SA 11"
+    ],
+    [
+     "1SA 12",
+     "1SA 13",
+     "1SA 14"
+    ],
+    [
+     "1SA 15",
+     "1SA 16",
+     "1SA 17",
+     "1SA 18"
+    ],
+    [
+     "1SA 19",
+     "1SA 20",
+     "1SA 21"
+    ],
+    [
+     "1SA 22",
+     "1SA 23",
+     "1SA 24"
+    ],
+    [
+     "1SA 25",
+     "1SA 26",
+     "1SA 27"
+    ],
+    [
+     "1SA 28",
+     "1SA 29",
+     "1SA 30",
+     "1SA 31"
+    ],
+    [
+     "2SA 1",
+     "2SA 2",
+     "2SA 3"
+    ],
+    [
+     "2SA 4",
+     "2SA 5",
+     "2SA 6"
+    ],
+    [
+     "2SA 7",
+     "2SA 8",
+     "2SA 9"
+    ],
+    [
+     "2SA 10",
+     "2SA 11",
+     "2SA 12",
+     "2SA 13"
+    ],
+    [
+     "2SA 14",
+     "2SA 15",
+     "2SA 16"
+    ],
+    [
+     "2SA 17",
+     "2SA 18",
+     "2SA 19"
+    ],
+    [
+     "2SA 20",
+     "2SA 21",
+     "2SA 22"
+    ],
+    [
+     "2SA 23",
+     "2SA 24",
+     "1KI 1",
+     "1KI 2"
+    ],
+    [
+     "1KI 3",
+     "1KI 4",
+     "1KI 5"
+    ],
+    [
+     "1KI 6",
+     "1KI 7",
+     "1KI 8"
+    ],
+    [
+     "1KI 9",
+     "1KI 10",
+     "1KI 11"
+    ],
+    [
+     "1KI 12",
+     "1KI 13",
+     "1KI 14",
+     "1KI 15"
+    ],
+    [
+     "1KI 16",
+     "1KI 17",
+     "1KI 18"
+    ],
+    [
+     "1KI 19",
+     "1KI 20",
+     "1KI 21"
+    ],
+    [
+     "1KI 22",
+     "2KI 1",
+     "2KI 2"
+    ],
+    [
+     "2KI 3",
+     "2KI 4",
+     "2KI 5",
+     "2KI 6"
+    ],
+    [
+     "2KI 7",
+     "2KI 8",
+     "2KI 9"
+    ],
+    [
+     "2KI 10",
+     "2KI 11",
+     "2KI 12"
+    ],
+    [
+     "2KI 13",
+     "2KI 14",
+     "2KI 15",
+     "2KI 16"
+    ],
+    [
+     "2KI 17",
+     "2KI 18",
+     "2KI 19"
+    ],
+    [
+     "2KI 20",
+     "2KI 21",
+     "2KI 22"
+    ],
+    [
+     "2KI 23",
+     "2KI 24",
+     "2KI 25"
+    ],
+    [
+     "1CH 1",
+     "1CH 2",
+     "1CH 3",
+     "1CH 4"
+    ],
+    [
+     "1CH 5",
+     "1CH 6",
+     "1CH 7"
+    ],
+    [
+     "1CH 8",
+     "1CH 9",
+     "1CH 10"
+    ],
+    [
+     "1CH 11",
+     "1CH 12",
+     "1CH 13"
+    ],
+    [
+     "1CH 14",
+     "1CH 15",
+     "1CH 16",
+     "1CH 17"
+    ],
+    [
+     "1CH 18",
+     "1CH 19",
+     "1CH 20"
+    ],
+    [
+     "1CH 21",
+     "1CH 22",
+     "1CH 23"
+    ],
+    [
+     "1CH 24",
+     "1CH 25",
+     "1CH 26"
+    ],
+    [
+     "1CH 27",
+     "1CH 28",
+     "1CH 29",
+     "2CH 1"
+    ],
+    [
+     "2CH 2",
+     "2CH 3",
+     "2CH 4"
+    ],
+    [
+     "2CH 5",
+     "2CH 6",
+     "2CH 7"
+    ],
+    [
+     "2CH 8",
+     "2CH 9",
+     "2CH 10"
+    ],
+    [
+     "2CH 11",
+     "2CH 12",
+     "2CH 13",
+     "2CH 14"
+    ],
+    [
+     "2CH 15",
+     "2CH 16",
+     "2CH 17"
+    ],
+    [
+     "2CH 18",
+     "2CH 19",
+     "2CH 20"
+    ],
+    [
+     "2CH 21",
+     "2CH 22",
+     "2CH 23"
+    ],
+    [
+     "2CH 24",
+     "2CH 25",
+     "2CH 26",
+     "2CH 27"
+    ],
+    [
+     "2CH 28",
+     "2CH 29",
+     "2CH 30"
+    ],
+    [
+     "2CH 31",
+     "2CH 32",
+     "2CH 33"
+    ],
+    [
+     "2CH 34",
+     "2CH 35",
+     "2CH 36"
+    ],
+    [
+     "EZR 1",
+     "EZR 2",
+     "EZR 3",
+     "EZR 4"
+    ],
+    [
+     "EZR 5",
+     "EZR 6",
+     "EZR 7"
+    ],
+    [
+     "EZR 8",
+     "EZR 9",
+     "EZR 10"
+    ],
+    [
+     "NEH 1",
+     "NEH 2",
+     "NEH 3"
+    ],
+    [
+     "NEH 4",
+     "NEH 5",
+     "NEH 6",
+     "NEH 7"
+    ],
+    [
+     "NEH 8",
+     "NEH 9",
+     "NEH 10"
+    ],
+    [
+     "NEH 11",
+     "NEH 12",
+     "NEH 13"
+    ],
+    [
+     "EST 1",
+     "EST 2",
+     "EST 3"
+    ],
+    [
+     "EST 4",
+     "EST 5",
+     "EST 6",
+     "EST 7"
+    ],
+    [
+     "EST 8",
+     "EST 9",
+     "EST 10"
+    ],
+    [
+     "JOB 1",
+     "JOB 2",
+     "JOB 3"
+    ],
+    [
+     "JOB 4",
+     "JOB 5",
+     "JOB 6",
+     "JOB 7"
+    ],
+    [
+     "JOB 8",
+     "JOB 9",
+     "JOB 10"
+    ],
+    [
+     "JOB 11",
+     "JOB 12",
+     "JOB 13"
+    ],
+    [
+     "JOB 14",
+     "JOB 15",
+     "JOB 16"
+    ],
+    [
+     "JOB 17",
+     "JOB 18",
+     "JOB 19",
+     "JOB 20"
+    ],
+    [
+     "JOB 21",
+     "JOB 22",
+     "JOB 23"
+    ],
+    [
+     "JOB 24",
+     "JOB 25",
+     "JOB 26"
+    ],
+    [
+     "JOB 27",
+     "JOB 28",
+     "JOB 29"
+    ],
+    [
+     "JOB 30",
+     "JOB 31",
+     "JOB 32",
+     "JOB 33"
+    ],
+    [
+     "JOB 34",
+     "JOB 35",
+     "JOB 36"
+    ],
+    [
+     "JOB 37",
+     "JOB 38",
+     "JOB 39"
+    ],
+    [
+     "JOB 40",
+     "JOB 41",
+     "JOB 42"
+    ],
+    [
+     "PSA 1",
+     "PSA 2",
+     "PSA 3",
+     "PSA 4"
+    ],
+    [
+     "PSA 5",
+     "PSA 6",
+     "PSA 7"
+    ],
+    [
+     "PSA 8",
+     "PSA 9",
+     "PSA 10"
+    ],
+    [
+     "PSA 11",
+     "PSA 12",
+     "PSA 13"
+    ],
+    [
+     "PSA 14",
+     "PSA 15",
+     "PSA 16",
+     "PSA 17"
+    ],
+    [
+     "PSA 18",
+     "PSA 19",
+     "PSA 20"
+    ],
+    [
+     "PSA 21",
+     "PSA 22",
+     "PSA 23"
+    ],
+    [
+     "PSA 24",
+     "PSA 25",
+     "PSA 26"
+    ],
+    [
+     "PSA 27",
+     "PSA 28",
+     "PSA 29",
+     "PSA 30"
+    ],
+    [
+     "PSA 31",
+     "PSA 32",
+     "PSA 33"
+    ],
+    [
+     "PSA 34",
+     "PSA 35",
+     "PSA 36"
+    ],
+    [
+     "PSA 37",
+     "PSA 38",
+     "PSA 39"
+    ],
+    [
+     "PSA 40",
+     "PSA 41",
+     "PSA 42",
+     "PSA 43"
+    ],
+    [
+     "PSA 44",
+     "PSA 45",
+     "PSA 46"
+    ],
+    [
+     "PSA 47",
+     "PSA 48",
+     "PSA 49"
+    ],
+    [
+     "PSA 50",
+     "PSA 51",
+     "PSA 52"
+    ],
+    [
+     "PSA 53",
+     "PSA 54",
+     "PSA 55",
+     "PSA 56"
+    ],
+    [
+     "PSA 57",
+     "PSA 58",
+     "PSA 59"
+    ],
+    [
+     "PSA 60",
+     "PSA 61",
+     "PSA 62"
+    ],
+    [
+     "PSA 63",
+     "PSA 64",
+     "PSA 65",
+     "PSA 66"
+    ],
+    [
+     "PSA 67",
+     "PSA 68",
+     "PSA 69"
+    ],
+    [
+     "PSA 70",
+     "PSA 71",
+     "PSA 72"
+    ],
+    [
+     "PSA 73",
+     "PSA 74",
+     "PSA 75"
+    ],
+    [
+     "PSA 76",
+     "PSA 77",
+     "PSA 78",
+     "PSA 79"
+    ],
+    [
+     "PSA 80",
+     "PSA 81",
+     "PSA 82"
+    ],
+    [
+     "PSA 83",
+     "PSA 84",
+     "PSA 85"
+    ],
+    [
+     "PSA 86",
+     "PSA 87",
+     "PSA 88"
+    ],
+    [
+     "PSA 89",
+     "PSA 90",
+     "PSA 91",
+     "PSA 92"
+    ],
+    [
+     "PSA 93",
+     "PSA 94",
+     "PSA 95"
+    ],
+    [
+     "PSA 96",
+     "PSA 97",
+     "PSA 98"
+    ],
+    [
+     "PSA 99",
+     "PSA 100",
+     "PSA 101"
+    ],
+    [
+     "PSA 102",
+     "PSA 103",
+     "PSA 104",
+     "PSA 105"
+    ],
+    [
+     "PSA 106",
+     "PSA 107",
+     "PSA 108"
+    ],
+    [
+     "PSA 109",
+     "PSA 110",
+     "PSA 111"
+    ],
+    [
+     "PSA 112",
+     "PSA 113",
+     "PSA 114"
+    ],
+    [
+     "PSA 115",
+     "PSA 116",
+     "PSA 117",
+     "PSA 118"
+    ],
+    [
+     "PSA 119",
+     "PSA 120",
+     "PSA 121"
+    ],
+    [
+     "PSA 122",
+     "PSA 123",
+     "PSA 124"
+    ],
+    [
+     "PSA 125",
+     "PSA 126",
+     "PSA 127"
+    ],
+    [
+     "PSA 128",
+     "PSA 129",
+     "PSA 130",
+     "PSA 131"
+    ],
+    [
+     "PSA 132",
+     "PSA 133",
+     "PSA 134"
+    ],
+    [
+     "PSA 135",
+     "PSA 136",
+     "PSA 137"
+    ],
+    [
+     "PSA 138",
+     "PSA 139",
+     "PSA 140"
+    ],
+    [
+     "PSA 141",
+     "PSA 142",
+     "PSA 143",
+     "PSA 144"
+    ],
+    [
+     "PSA 145",
+     "PSA 146",
+     "PSA 147"
+    ],
+    [
+     "PSA 148",
+     "PSA 149",
+     "PSA 150"
+    ],
+    [
+     "PRO 1",
+     "PRO 2",
+     "PRO 3"
+    ],
+    [
+     "PRO 4",
+     "PRO 5",
+     "PRO 6",
+     "PRO 7"
+    ],
+    [
+     "PRO 8",
+     "PRO 9",
+     "PRO 10"
+    ],
+    [
+     "PRO 11",
+     "PRO 12",
+     "PRO 13"
+    ],
+    [
+     "PRO 14",
+     "PRO 15",
+     "PRO 16"
+    ],
+    [
+     "PRO 17",
+     "PRO 18",
+     "PRO 19",
+     "PRO 20"
+    ],
+    [
+     "PRO 21",
+     "PRO 22",
+     "PRO 23"
+    ],
+    [
+     "PRO 24",
+     "PRO 25",
+     "PRO 26"
+    ],
+    [
+     "PRO 27",
+     "PRO 28",
+     "PRO 29",
+     "PRO 30"
+    ],
+    [
+     "PRO 31",
+     "ECC 1",
+     "ECC 2"
+    ],
+    [
+     "ECC 3",
+     "ECC 4",
+     "ECC 5"
+    ],
+    [
+     "ECC 6",
+     "ECC 7",
+     "ECC 8"
+    ],
+    [
+     "ECC 9",
+     "ECC 10",
+     "ECC 11",
+     "ECC 12"
+    ],
+    [
+     "SNG 1",
+     "SNG 2",
+     "SNG 3"
+    ],
+    [
+     "SNG 4",
+     "SNG 5",
+     "SNG 6"
+    ],
+    [
+     "SNG 7",
+     "SNG 8",
+     "ISA 1"
+    ],
+    [
+     "ISA 2",
+     "ISA 3",
+     "ISA 4",
+     "ISA 5"
+    ],
+    [
+     "ISA 6",
+     "ISA 7",
+     "ISA 8"
+    ],
+    [
+     "ISA 9",
+     "ISA 10",
+     "ISA 11"
+    ],
+    [
+     "ISA 12",
+     "ISA 13",
+     "ISA 14"
+    ],
+    [
+     "ISA 15",
+     "ISA 16",
+     "ISA 17",
+     "ISA 18"
+    ],
+    [
+     "ISA 19",
+     "ISA 20",
+     "ISA 21"
+    ],
+    [
+     "ISA 22",
+     "ISA 23",
+     "ISA 24"
+    ],
+    [
+     "ISA 25",
+     "ISA 26",
+     "ISA 27"
+    ],
+    [
+     "ISA 28",
+     "ISA 29",
+     "ISA 30",
+     "ISA 31"
+    ],
+    [
+     "ISA 32",
+     "ISA 33",
+     "ISA 34"
+    ],
+    [
+     "ISA 35",
+     "ISA 36",
+     "ISA 37"
+    ],
+    [
+     "ISA 38",
+     "ISA 39",
+     "ISA 40"
+    ],
+    [
+     "ISA 41",
+     "ISA 42",
+     "ISA 43",
+     "ISA 44"
+    ],
+    [
+     "ISA 45",
+     "ISA 46",
+     "ISA 47"
+    ],
+    [
+     "ISA 48",
+     "ISA 49",
+     "ISA 50"
+    ],
+    [
+     "ISA 51",
+     "ISA 52",
+     "ISA 53"
+    ],
+    [
+     "ISA 54",
+     "ISA 55",
+     "ISA 56",
+     "ISA 57"
+    ],
+    [
+     "ISA 58",
+     "ISA 59",
+     "ISA 60"
+    ],
+    [
+     "ISA 61",
+     "ISA 62",
+     "ISA 63"
+    ],
+    [
+     "ISA 64",
+     "ISA 65",
+     "ISA 66"
+    ],
+    [
+     "JER 1",
+     "JER 2",
+     "JER 3",
+     "JER 4"
+    ],
+    [
+     "JER 5",
+     "JER 6",
+     "JER 7"
+    ],
+    [
+     "JER 8",
+     "JER 9",
+     "JER 10"
+    ],
+    [
+     "JER 11",
+     "JER 12",
+     "JER 13",
+     "JER 14"
+    ],
+    [
+     "JER 15",
+     "JER 16",
+     "JER 17"
+    ],
+    [
+     "JER 18",
+     "JER 19",
+     "JER 20"
+    ],
+    [
+     "JER 21",
+     "JER 22",
+     "JER 23"
+    ],
+    [
+     "JER 24",
+     "JER 25",
+     "JER 26",
+     "JER 27"
+    ],
+    [
+     "JER 28",
+     "JER 29",
+     "JER 30"
+    ],
+    [
+     "JER 31",
+     "JER 32",
+     "JER 33"
+    ],
+    [
+     "JER 34",
+     "JER 35",
+     "JER 36"
+    ],
+    [
+     "JER 37",
+     "JER 38",
+     "JER 39",
+     "JER 40"
+    ],
+    [
+     "JER 41",
+     "JER 42",
+     "JER 43"
+    ],
+    [
+     "JER 44",
+     "JER 45",
+     "JER 46"
+    ],
+    [
+     "JER 47",
+     "JER 48",
+     "JER 49"
+    ],
+    [
+     "JER 50",
+     "JER 51",
+     "JER 52",
+     "LAM 1"
+    ],
+    [
+     "LAM 2",
+     "LAM 3",
+     "LAM 4"
+    ],
+    [
+     "LAM 5",
+     "EZK 1",
+     "EZK 2"
+    ],
+    [
+     "EZK 3",
+     "EZK 4",
+     "EZK 5"
+    ],
+    [
+     "EZK 6",
+     "EZK 7",
+     "EZK 8",
+     "EZK 9"
+    ],
+    [
+     "EZK 10",
+     "EZK 11",
+     "EZK 12"
+    ],
+    [
+     "EZK 13",
+     "EZK 14",
+     "EZK 15"
+    ],
+    [
+     "EZK 16",
+     "EZK 17",
+     "EZK 18"
+    ],
+    [
+     "EZK 19",
+     "EZK 20",
+     "EZK 21",
+     "EZK 22"
+    ],
+    [
+     "EZK 23",
+     "EZK 24",
+     "EZK 25"
+    ],
+    [
+     "EZK 26",
+     "EZK 27",
+     "EZK 28"
+    ],
+    [
+     "EZK 29",
+     "EZK 30",
+     "EZK 31"
+    ],
+    [
+     "EZK 32",
+     "EZK 33",
+     "EZK 34",
+     "EZK 35"
+    ],
+    [
+     "EZK 36",
+     "EZK 37",
+     "EZK 38"
+    ],
+    [
+     "EZK 39",
+     "EZK 40",
+     "EZK 41"
+    ],
+    [
+     "EZK 42",
+     "EZK 43",
+     "EZK 44"
+    ],
+    [
+     "EZK 45",
+     "EZK 46",
+     "EZK 47",
+     "EZK 48"
+    ],
+    [
+     "DAN 1",
+     "DAN 2",
+     "DAN 3"
+    ],
+    [
+     "DAN 4",
+     "DAN 5",
+     "DAN 6"
+    ],
+    [
+     "DAN 7",
+     "DAN 8",
+     "DAN 9"
+    ],
+    [
+     "DAN 10",
+     "DAN 11",
+     "DAN 12",
+     "HOS 1"
+    ],
+    [
+     "HOS 2",
+     "HOS 3",
+     "HOS 4"
+    ],
+    [
+     "HOS 5",
+     "HOS 6",
+     "HOS 7"
+    ],
+    [
+     "HOS 8",
+     "HOS 9",
+     "HOS 10",
+     "HOS 11"
+    ],
+    [
+     "HOS 12",
+     "HOS 13",
+     "HOS 14"
+    ],
+    [
+     "JOL 1",
+     "JOL 2",
+     "JOL 3"
+    ],
+    [
+     "AMO 1",
+     "AMO 2",
+     "AMO 3"
+    ],
+    [
+     "AMO 4",
+     "AMO 5",
+     "AMO 6",
+     "AMO 7"
+    ],
+    [
+     "AMO 8",
+     "AMO 9",
+     "OBA 1"
+    ],
+    [
+     "JON 1",
+     "JON 2",
+     "JON 3"
+    ],
+    [
+     "JON 4",
+     "MIC 1",
+     "MIC 2"
+    ],
+    [
+     "MIC 3",
+     "MIC 4",
+     "MIC 5",
+     "MIC 6"
+    ],
+    [
+     "MIC 7",
+     "NAM 1",
+     "NAM 2"
+    ],
+    [
+     "NAM 3",
+     "HAB 1",
+     "HAB 2"
+    ],
+    [
+     "HAB 3",
+     "ZEP 1",
+     "ZEP 2"
+    ],
+    [
+     "ZEP 3",
+     "HAG 1",
+     "HAG 2",
+     "ZEC 1"
+    ],
+    [
+     "ZEC 2",
+     "ZEC 3",
+     "ZEC 4"
+    ],
+    [
+     "ZEC 5",
+     "ZEC 6",
+     "ZEC 7"
+    ],
+    [
+     "ZEC 8",
+     "ZEC 9",
+     "ZEC 10"
+    ],
+    [
+     "ZEC 11",
+     "ZEC 12",
+     "ZEC 13",
+     "ZEC 14"
+    ],
+    [
+     "MAL 1",
+     "MAL 2",
+     "MAL 3"
+    ],
+    [
+     "MAL 4",
+     "MAT 1",
+     "MAT 2"
+    ],
+    [
+     "MAT 3",
+     "MAT 4",
+     "MAT 5"
+    ],
+    [
+     "MAT 6",
+     "MAT 7",
+     "MAT 8",
+     "MAT 9"
+    ],
+    [
+     "MAT 10",
+     "MAT 11",
+     "MAT 12"
+    ],
+    [
+     "MAT 13",
+     "MAT 14",
+     "MAT 15"
+    ],
+    [
+     "MAT 16",
+     "MAT 17",
+     "MAT 18"
+    ],
+    [
+     "MAT 19",
+     "MAT 20",
+     "MAT 21",
+     "MAT 22"
+    ],
+    [
+     "MAT 23",
+     "MAT 24",
+     "MAT 25"
+    ],
+    [
+     "MAT 26",
+     "MAT 27",
+     "MAT 28"
+    ],
+    [
+     "MRK 1",
+     "MRK 2",
+     "MRK 3"
+    ],
+    [
+     "MRK 4",
+     "MRK 5",
+     "MRK 6",
+     "MRK 7"
+    ],
+    [
+     "MRK 8",
+     "MRK 9",
+     "MRK 10"
+    ],
+    [
+     "MRK 11",
+     "MRK 12",
+     "MRK 13"
+    ],
+    [
+     "MRK 14",
+     "MRK 15",
+     "MRK 16",
+     "LUK 1"
+    ],
+    [
+     "LUK 2",
+     "LUK 3",
+     "LUK 4"
+    ],
+    [
+     "LUK 5",
+     "LUK 6",
+     "LUK 7"
+    ],
+    [
+     "LUK 8",
+     "LUK 9",
+     "LUK 10"
+    ],
+    [
+     "LUK 11",
+     "LUK 12",
+     "LUK 13",
+     "LUK 14"
+    ],
+    [
+     "LUK 15",
+     "LUK 16",
+     "LUK 17"
+    ],
+    [
+     "LUK 18",
+     "LUK 19",
+     "LUK 20"
+    ],
+    [
+     "LUK 21",
+     "LUK 22",
+     "LUK 23"
+    ],
+    [
+     "LUK 24",
+     "JHN 1",
+     "JHN 2",
+     "JHN 3"
+    ],
+    [
+     "JHN 4",
+     "JHN 5",
+     "JHN 6"
+    ],
+    [
+     "JHN 7",
+     "JHN 8",
+     "JHN 9"
+    ],
+    [
+     "JHN 10",
+     "JHN 11",
+     "JHN 12"
+    ],
+    [
+     "JHN 13",
+     "JHN 14",
+     "JHN 15",
+     "JHN 16"
+    ],
+    [
+     "JHN 17",
+     "JHN 18",
+     "JHN 19"
+    ],
+    [
+     "JHN 20",
+     "JHN 21",
+     "ACT 1"
+    ],
+    [
+     "ACT 2",
+     "ACT 3",
+     "ACT 4"
+    ],
+    [
+     "ACT 5",
+     "ACT 6",
+     "ACT 7",
+     "ACT 8"
+    ],
+    [
+     "ACT 9",
+     "ACT 10",
+     "ACT 11"
+    ],
+    [
+     "ACT 12",
+     "ACT 13",
+     "ACT 14"
+    ],
+    [
+     "ACT 15",
+     "ACT 16",
+     "ACT 17"
+    ],
+    [
+     "ACT 18",
+     "ACT 19",
+     "ACT 20",
+     "ACT 21"
+    ],
+    [
+     "ACT 22",
+     "ACT 23",
+     "ACT 24"
+    ],
+    [
+     "ACT 25",
+     "ACT 26",
+     "ACT 27"
+    ],
+    [
+     "ACT 28",
+     "ROM 1",
+     "ROM 2"
+    ],
+    [
+     "ROM 3",
+     "ROM 4",
+     "ROM 5",
+     "ROM 6"
+    ],
+    [
+     "ROM 7",
+     "ROM 8",
+     "ROM 9"
+    ],
+    [
+     "ROM 10",
+     "ROM 11",
+     "ROM 12"
+    ],
+    [
+     "ROM 13",
+     "ROM 14",
+     "ROM 15"
+    ],
+    [
+     "ROM 16",
+     "1CO 1",
+     "1CO 2",
+     "1CO 3"
+    ],
+    [
+     "1CO 4",
+     "1CO 5",
+     "1CO 6"
+    ],
+    [
+     "1CO 7",
+     "1CO 8",
+     "1CO 9"
+    ],
+    [
+     "1CO 10",
+     "1CO 11",
+     "1CO 12"
+    ],
+    [
+     "1CO 13",
+     "1CO 14",
+     "1CO 15",
+     "1CO 16"
+    ],
+    [
+     "2CO 1",
+     "2CO 2",
+     "2CO 3"
+    ],
+    [
+     "2CO 4",
+     "2CO 5",
+     "2CO 6"
+    ],
+    [
+     "2CO 7",
+     "2CO 8",
+     "2CO 9",
+     "2CO 10"
+    ],
+    [
+     "2CO 11",
+     "2CO 12",
+     "2CO 13"
+    ],
+    [
+     "GAL 1",
+     "GAL 2",
+     "GAL 3"
+    ],
+    [
+     "GAL 4",
+     "GAL 5",
+     "GAL 6"
+    ],
+    [
+     "EPH 1",
+     "EPH 2",
+     "EPH 3",
+     "EPH 4"
+    ],
+    [
+     "EPH 5",
+     "EPH 6",
+     "PHP 1"
+    ],
+    [
+     "PHP 2",
+     "PHP 3",
+     "PHP 4"
+    ],
+    [
+     "COL 1",
+     "COL 2",
+     "COL 3"
+    ],
+    [
+     "COL 4",
+     "1TH 1",
+     "1TH 2",
+     "1TH 3"
+    ],
+    [
+     "1TH 4",
+     "1TH 5",
+     "2TH 1"
+    ],
+    [
+     "2TH 2",
+     "2TH 3",
+     "1TI 1"
+    ],
+    [
+     "1TI 2",
+     "1TI 3",
+     "1TI 4"
+    ],
+    [
+     "1TI 5",
+     "1TI 6",
+     "2TI 1",
+     "2TI 2"
+    ],
+    [
+     "2TI 3",
+     "2TI 4",
+     "TIT 1"
+    ],
+    [
+     "TIT 2",
+     "TIT 3",
+     "PHM 1"
+    ],
+    [
+     "HEB 1",
+     "HEB 2",
+     "HEB 3"
+    ],
+    [
+     "HEB 4",
+     "HEB 5",
+     "HEB 6",
+     "HEB 7"
+    ],
+    [
+     "HEB 8",
+     "HEB 9",
+     "HEB 10"
+    ],
+    [
+     "HEB 11",
+     "HEB 12",
+     "HEB 13"
+    ],
+    [
+     "JAS 1",
+     "JAS 2",
+     "JAS 3"
+    ],
+    [
+     "JAS 4",
+     "JAS 5",
+     "1PE 1",
+     "1PE 2"
+    ],
+    [
+     "1PE 3",
+     "1PE 4",
+     "1PE 5"
+    ],
+    [
+     "2PE 1",
+     "2PE 2",
+     "2PE 3"
+    ],
+    [
+     "1JN 1",
+     "1JN 2",
+     "1JN 3"
+    ],
+    [
+     "1JN 4",
+     "1JN 5",
+     "2JN 1",
+     "3JN 1"
+    ],
+    [
+     "JUD 1",
+     "REV 1",
+     "REV 2"
+    ],
+    [
+     "REV 3",
+     "REV 4",
+     "REV 5"
+    ],
+    [
+     "REV 6",
+     "REV 7",
+     "REV 8"
+    ],
+    [
+     "REV 9",
+     "REV 10",
+     "REV 11",
+     "REV 12"
+    ],
+    [
+     "REV 13",
+     "REV 14",
+     "REV 15"
+    ],
+    [
+     "REV 16",
+     "REV 17",
+     "REV 18"
+    ],
+    [
+     "REV 19",
+     "REV 20",
+     "REV 21",
+     "REV 22"
+    ]
+   ]
+  },
+  {
+   "id": "ot-nt-year",
+   "category": "whole-bible",
+   "title": "Old & New Testament Together",
+   "summary": "Walk through the Old and New Testaments side by side over a year.",
+   "colors": [
+    "313942",
+    "8B7D6B"
+   ],
+   "days": [
+    [
+     "GEN 1",
+     "GEN 2",
+     "MAT 1"
+    ],
+    [
+     "GEN 3",
+     "GEN 4",
+     "GEN 5",
+     "MAT 2"
+    ],
+    [
+     "GEN 6",
+     "GEN 7",
+     "MAT 3"
+    ],
+    [
+     "GEN 8",
+     "GEN 9",
+     "GEN 10",
+     "MAT 4"
+    ],
+    [
+     "GEN 11",
+     "GEN 12",
+     "MAT 5"
+    ],
+    [
+     "GEN 13",
+     "GEN 14",
+     "GEN 15",
+     "MAT 6"
+    ],
+    [
+     "GEN 16",
+     "GEN 17",
+     "MAT 7"
+    ],
+    [
+     "GEN 18",
+     "GEN 19",
+     "GEN 20",
+     "MAT 8"
+    ],
+    [
+     "GEN 21",
+     "GEN 22",
+     "MAT 9"
+    ],
+    [
+     "GEN 23",
+     "GEN 24",
+     "GEN 25",
+     "MAT 10"
+    ],
+    [
+     "GEN 26",
+     "GEN 27",
+     "MAT 11"
+    ],
+    [
+     "GEN 28",
+     "GEN 29",
+     "GEN 30",
+     "MAT 12"
+    ],
+    [
+     "GEN 31",
+     "GEN 32",
+     "GEN 33",
+     "MAT 13"
+    ],
+    [
+     "GEN 34",
+     "GEN 35",
+     "MAT 14"
+    ],
+    [
+     "GEN 36",
+     "GEN 37",
+     "GEN 38",
+     "MAT 15"
+    ],
+    [
+     "GEN 39",
+     "GEN 40",
+     "MAT 16"
+    ],
+    [
+     "GEN 41",
+     "GEN 42",
+     "GEN 43",
+     "MAT 17"
+    ],
+    [
+     "GEN 44",
+     "GEN 45",
+     "MAT 18"
+    ],
+    [
+     "GEN 46",
+     "GEN 47",
+     "GEN 48",
+     "MAT 19"
+    ],
+    [
+     "GEN 49",
+     "GEN 50",
+     "MAT 20"
+    ],
+    [
+     "EXO 1",
+     "EXO 2",
+     "EXO 3",
+     "MAT 21"
+    ],
+    [
+     "EXO 4",
+     "EXO 5",
+     "MAT 22"
+    ],
+    [
+     "EXO 6",
+     "EXO 7",
+     "EXO 8",
+     "MAT 23"
+    ],
+    [
+     "EXO 9",
+     "EXO 10",
+     "EXO 11",
+     "MAT 24"
+    ],
+    [
+     "EXO 12",
+     "EXO 13",
+     "MAT 25"
+    ],
+    [
+     "EXO 14",
+     "EXO 15",
+     "EXO 16",
+     "MAT 26"
+    ],
+    [
+     "EXO 17",
+     "EXO 18",
+     "MAT 27"
+    ],
+    [
+     "EXO 19",
+     "EXO 20",
+     "EXO 21",
+     "MAT 28"
+    ],
+    [
+     "EXO 22",
+     "EXO 23",
+     "MRK 1"
+    ],
+    [
+     "EXO 24",
+     "EXO 25",
+     "EXO 26",
+     "MRK 2"
+    ],
+    [
+     "EXO 27",
+     "EXO 28",
+     "MRK 3"
+    ],
+    [
+     "EXO 29",
+     "EXO 30",
+     "EXO 31",
+     "MRK 4"
+    ],
+    [
+     "EXO 32",
+     "EXO 33",
+     "MRK 5"
+    ],
+    [
+     "EXO 34",
+     "EXO 35",
+     "EXO 36",
+     "MRK 6"
+    ],
+    [
+     "EXO 37",
+     "EXO 38",
+     "EXO 39",
+     "MRK 7"
+    ],
+    [
+     "EXO 40",
+     "LEV 1",
+     "MRK 8"
+    ],
+    [
+     "LEV 2",
+     "LEV 3",
+     "LEV 4",
+     "MRK 9"
+    ],
+    [
+     "LEV 5",
+     "LEV 6",
+     "MRK 10"
+    ],
+    [
+     "LEV 7",
+     "LEV 8",
+     "LEV 9",
+     "MRK 11"
+    ],
+    [
+     "LEV 10",
+     "LEV 11",
+     "MRK 12"
+    ],
+    [
+     "LEV 12",
+     "LEV 13",
+     "LEV 14",
+     "MRK 13"
+    ],
+    [
+     "LEV 15",
+     "LEV 16",
+     "MRK 14"
+    ],
+    [
+     "LEV 17",
+     "LEV 18",
+     "LEV 19",
+     "MRK 15"
+    ],
+    [
+     "LEV 20",
+     "LEV 21",
+     "MRK 16"
+    ],
+    [
+     "LEV 22",
+     "LEV 23",
+     "LEV 24",
+     "LUK 1"
+    ],
+    [
+     "LEV 25",
+     "LEV 26",
+     "LEV 27",
+     "LUK 2"
+    ],
+    [
+     "NUM 1",
+     "NUM 2",
+     "LUK 3"
+    ],
+    [
+     "NUM 3",
+     "NUM 4",
+     "NUM 5",
+     "LUK 4"
+    ],
+    [
+     "NUM 6",
+     "NUM 7",
+     "LUK 5"
+    ],
+    [
+     "NUM 8",
+     "NUM 9",
+     "NUM 10",
+     "LUK 6"
+    ],
+    [
+     "NUM 11",
+     "NUM 12",
+     "LUK 7"
+    ],
+    [
+     "NUM 13",
+     "NUM 14",
+     "NUM 15",
+     "LUK 8"
+    ],
+    [
+     "NUM 16",
+     "NUM 17",
+     "LUK 9"
+    ],
+    [
+     "NUM 18",
+     "NUM 19",
+     "NUM 20",
+     "LUK 10"
+    ],
+    [
+     "NUM 21",
+     "NUM 22",
+     "LUK 11"
+    ],
+    [
+     "NUM 23",
+     "NUM 24",
+     "NUM 25",
+     "LUK 12"
+    ],
+    [
+     "NUM 26",
+     "NUM 27",
+     "NUM 28",
+     "LUK 13"
+    ],
+    [
+     "NUM 29",
+     "NUM 30",
+     "LUK 14"
+    ],
+    [
+     "NUM 31",
+     "NUM 32",
+     "NUM 33",
+     "LUK 15"
+    ],
+    [
+     "NUM 34",
+     "NUM 35",
+     "LUK 16"
+    ],
+    [
+     "NUM 36",
+     "DEU 1",
+     "DEU 2",
+     "LUK 17"
+    ],
+    [
+     "DEU 3",
+     "DEU 4",
+     "LUK 18"
+    ],
+    [
+     "DEU 5",
+     "DEU 6",
+     "DEU 7",
+     "LUK 19"
+    ],
+    [
+     "DEU 8",
+     "DEU 9",
+     "LUK 20"
+    ],
+    [
+     "DEU 10",
+     "DEU 11",
+     "DEU 12",
+     "LUK 21"
+    ],
+    [
+     "DEU 13",
+     "DEU 14",
+     "LUK 22"
+    ],
+    [
+     "DEU 15",
+     "DEU 16",
+     "DEU 17",
+     "LUK 23"
+    ],
+    [
+     "DEU 18",
+     "DEU 19",
+     "DEU 20",
+     "LUK 24"
+    ],
+    [
+     "DEU 21",
+     "DEU 22",
+     "JHN 1"
+    ],
+    [
+     "DEU 23",
+     "DEU 24",
+     "DEU 25",
+     "JHN 2"
+    ],
+    [
+     "DEU 26",
+     "DEU 27",
+     "JHN 3"
+    ],
+    [
+     "DEU 28",
+     "DEU 29",
+     "DEU 30",
+     "JHN 4"
+    ],
+    [
+     "DEU 31",
+     "DEU 32",
+     "JHN 5"
+    ],
+    [
+     "DEU 33",
+     "DEU 34",
+     "JOS 1",
+     "JHN 6"
+    ],
+    [
+     "JOS 2",
+     "JOS 3",
+     "JHN 7"
+    ],
+    [
+     "JOS 4",
+     "JOS 5",
+     "JOS 6",
+     "JHN 8"
+    ],
+    [
+     "JOS 7",
+     "JOS 8",
+     "JHN 9"
+    ],
+    [
+     "JOS 9",
+     "JOS 10",
+     "JOS 11",
+     "JHN 10"
+    ],
+    [
+     "JOS 12",
+     "JOS 13",
+     "JOS 14",
+     "JHN 11"
+    ],
+    [
+     "JOS 15",
+     "JOS 16",
+     "JHN 12"
+    ],
+    [
+     "JOS 17",
+     "JOS 18",
+     "JOS 19",
+     "JHN 13"
+    ],
+    [
+     "JOS 20",
+     "JOS 21",
+     "JHN 14"
+    ],
+    [
+     "JOS 22",
+     "JOS 23",
+     "JOS 24",
+     "JHN 15"
+    ],
+    [
+     "JDG 1",
+     "JDG 2",
+     "JHN 16"
+    ],
+    [
+     "JDG 3",
+     "JDG 4",
+     "JDG 5",
+     "JHN 17"
+    ],
+    [
+     "JDG 6",
+     "JDG 7",
+     "JHN 18"
+    ],
+    [
+     "JDG 8",
+     "JDG 9",
+     "JDG 10",
+     "JHN 19"
+    ],
+    [
+     "JDG 11",
+     "JDG 12",
+     "JHN 20"
+    ],
+    [
+     "JDG 13",
+     "JDG 14",
+     "JDG 15",
+     "JHN 21"
+    ],
+    [
+     "JDG 16",
+     "JDG 17",
+     "JDG 18",
+     "ACT 1"
+    ],
+    [
+     "JDG 19",
+     "JDG 20",
+     "ACT 2"
+    ],
+    [
+     "JDG 21",
+     "RUT 1",
+     "RUT 2",
+     "ACT 3"
+    ],
+    [
+     "RUT 3",
+     "RUT 4",
+     "ACT 4"
+    ],
+    [
+     "1SA 1",
+     "1SA 2",
+     "1SA 3",
+     "ACT 5"
+    ],
+    [
+     "1SA 4",
+     "1SA 5",
+     "ACT 6"
+    ],
+    [
+     "1SA 6",
+     "1SA 7",
+     "1SA 8",
+     "ACT 7"
+    ],
+    [
+     "1SA 9",
+     "1SA 10",
+     "ACT 8"
+    ],
+    [
+     "1SA 11",
+     "1SA 12",
+     "1SA 13",
+     "ACT 9"
+    ],
+    [
+     "1SA 14",
+     "1SA 15",
+     "ACT 10"
+    ],
+    [
+     "1SA 16",
+     "1SA 17",
+     "1SA 18",
+     "ACT 11"
+    ],
+    [
+     "1SA 19",
+     "1SA 20",
+     "1SA 21",
+     "ACT 12"
+    ],
+    [
+     "1SA 22",
+     "1SA 23",
+     "ACT 13"
+    ],
+    [
+     "1SA 24",
+     "1SA 25",
+     "1SA 26",
+     "ACT 14"
+    ],
+    [
+     "1SA 27",
+     "1SA 28",
+     "ACT 15"
+    ],
+    [
+     "1SA 29",
+     "1SA 30",
+     "1SA 31",
+     "ACT 16"
+    ],
+    [
+     "2SA 1",
+     "2SA 2",
+     "ACT 17"
+    ],
+    [
+     "2SA 3",
+     "2SA 4",
+     "2SA 5",
+     "ACT 18"
+    ],
+    [
+     "2SA 6",
+     "2SA 7",
+     "ACT 19"
+    ],
+    [
+     "2SA 8",
+     "2SA 9",
+     "2SA 10",
+     "ACT 20"
+    ],
+    [
+     "2SA 11",
+     "2SA 12",
+     "ACT 21"
+    ],
+    [
+     "2SA 13",
+     "2SA 14",
+     "2SA 15",
+     "ACT 22"
+    ],
+    [
+     "2SA 16",
+     "2SA 17",
+     "2SA 18",
+     "ACT 23"
+    ],
+    [
+     "2SA 19",
+     "2SA 20",
+     "ACT 24"
+    ],
+    [
+     "2SA 21",
+     "2SA 22",
+     "2SA 23",
+     "ACT 25"
+    ],
+    [
+     "2SA 24",
+     "1KI 1",
+     "ACT 26"
+    ],
+    [
+     "1KI 2",
+     "1KI 3",
+     "1KI 4",
+     "ACT 27"
+    ],
+    [
+     "1KI 5",
+     "1KI 6",
+     "ACT 28"
+    ],
+    [
+     "1KI 7",
+     "1KI 8",
+     "1KI 9",
+     "ROM 1"
+    ],
+    [
+     "1KI 10",
+     "1KI 11",
+     "ROM 2"
+    ],
+    [
+     "1KI 12",
+     "1KI 13",
+     "1KI 14",
+     "ROM 3"
+    ],
+    [
+     "1KI 15",
+     "1KI 16",
+     "ROM 4"
+    ],
+    [
+     "1KI 17",
+     "1KI 18",
+     "1KI 19",
+     "ROM 5"
+    ],
+    [
+     "1KI 20",
+     "1KI 21",
+     "1KI 22",
+     "ROM 6"
+    ],
+    [
+     "2KI 1",
+     "2KI 2",
+     "ROM 7"
+    ],
+    [
+     "2KI 3",
+     "2KI 4",
+     "2KI 5",
+     "ROM 8"
+    ],
+    [
+     "2KI 6",
+     "2KI 7",
+     "ROM 9"
+    ],
+    [
+     "2KI 8",
+     "2KI 9",
+     "2KI 10",
+     "ROM 10"
+    ],
+    [
+     "2KI 11",
+     "2KI 12",
+     "ROM 11"
+    ],
+    [
+     "2KI 13",
+     "2KI 14",
+     "2KI 15",
+     "ROM 12"
+    ],
+    [
+     "2KI 16",
+     "2KI 17",
+     "ROM 13"
+    ],
+    [
+     "2KI 18",
+     "2KI 19",
+     "2KI 20",
+     "ROM 14"
+    ],
+    [
+     "2KI 21",
+     "2KI 22",
+     "ROM 15"
+    ],
+    [
+     "2KI 23",
+     "2KI 24",
+     "2KI 25",
+     "ROM 16"
+    ],
+    [
+     "1CH 1",
+     "1CH 2",
+     "1CH 3",
+     "1CO 1"
+    ],
+    [
+     "1CH 4",
+     "1CH 5",
+     "1CO 2"
+    ],
+    [
+     "1CH 6",
+     "1CH 7",
+     "1CH 8",
+     "1CO 3"
+    ],
+    [
+     "1CH 9",
+     "1CH 10",
+     "1CO 4"
+    ],
+    [
+     "1CH 11",
+     "1CH 12",
+     "1CH 13",
+     "1CO 5"
+    ],
+    [
+     "1CH 14",
+     "1CH 15",
+     "1CO 6"
+    ],
+    [
+     "1CH 16",
+     "1CH 17",
+     "1CH 18",
+     "1CO 7"
+    ],
+    [
+     "1CH 19",
+     "1CH 20",
+     "1CO 8"
+    ],
+    [
+     "1CH 21",
+     "1CH 22",
+     "1CH 23",
+     "1CO 9"
+    ],
+    [
+     "1CH 24",
+     "1CH 25",
+     "1CO 10"
+    ],
+    [
+     "1CH 26",
+     "1CH 27",
+     "1CH 28",
+     "1CO 11"
+    ],
+    [
+     "1CH 29",
+     "2CH 1",
+     "2CH 2",
+     "1CO 12"
+    ],
+    [
+     "2CH 3",
+     "2CH 4",
+     "1CO 13"
+    ],
+    [
+     "2CH 5",
+     "2CH 6",
+     "2CH 7",
+     "1CO 14"
+    ],
+    [
+     "2CH 8",
+     "2CH 9",
+     "1CO 15"
+    ],
+    [
+     "2CH 10",
+     "2CH 11",
+     "2CH 12",
+     "1CO 16"
+    ],
+    [
+     "2CH 13",
+     "2CH 14",
+     "2CO 1"
+    ],
+    [
+     "2CH 15",
+     "2CH 16",
+     "2CH 17",
+     "2CO 2"
+    ],
+    [
+     "2CH 18",
+     "2CH 19",
+     "2CO 3"
+    ],
+    [
+     "2CH 20",
+     "2CH 21",
+     "2CH 22",
+     "2CO 4"
+    ],
+    [
+     "2CH 23",
+     "2CH 24",
+     "2CO 5"
+    ],
+    [
+     "2CH 25",
+     "2CH 26",
+     "2CH 27",
+     "2CO 6"
+    ],
+    [
+     "2CH 28",
+     "2CH 29",
+     "2CH 30",
+     "2CO 7"
+    ],
+    [
+     "2CH 31",
+     "2CH 32",
+     "2CO 8"
+    ],
+    [
+     "2CH 33",
+     "2CH 34",
+     "2CH 35",
+     "2CO 9"
+    ],
+    [
+     "2CH 36",
+     "EZR 1",
+     "2CO 10"
+    ],
+    [
+     "EZR 2",
+     "EZR 3",
+     "EZR 4",
+     "2CO 11"
+    ],
+    [
+     "EZR 5",
+     "EZR 6",
+     "2CO 12"
+    ],
+    [
+     "EZR 7",
+     "EZR 8",
+     "EZR 9",
+     "2CO 13"
+    ],
+    [
+     "EZR 10",
+     "NEH 1",
+     "GAL 1"
+    ],
+    [
+     "NEH 2",
+     "NEH 3",
+     "NEH 4",
+     "GAL 2"
+    ],
+    [
+     "NEH 5",
+     "NEH 6",
+     "GAL 3"
+    ],
+    [
+     "NEH 7",
+     "NEH 8",
+     "NEH 9",
+     "GAL 4"
+    ],
+    [
+     "NEH 10",
+     "NEH 11",
+     "NEH 12",
+     "GAL 5"
+    ],
+    [
+     "NEH 13",
+     "EST 1",
+     "GAL 6"
+    ],
+    [
+     "EST 2",
+     "EST 3",
+     "EST 4",
+     "EPH 1"
+    ],
+    [
+     "EST 5",
+     "EST 6",
+     "EPH 2"
+    ],
+    [
+     "EST 7",
+     "EST 8",
+     "EST 9",
+     "EPH 3"
+    ],
+    [
+     "EST 10",
+     "JOB 1",
+     "EPH 4"
+    ],
+    [
+     "JOB 2",
+     "JOB 3",
+     "JOB 4",
+     "EPH 5"
+    ],
+    [
+     "JOB 5",
+     "JOB 6",
+     "EPH 6"
+    ],
+    [
+     "JOB 7",
+     "JOB 8",
+     "JOB 9",
+     "PHP 1"
+    ],
+    [
+     "JOB 10",
+     "JOB 11",
+     "PHP 2"
+    ],
+    [
+     "JOB 12",
+     "JOB 13",
+     "JOB 14",
+     "PHP 3"
+    ],
+    [
+     "JOB 15",
+     "JOB 16",
+     "JOB 17",
+     "PHP 4"
+    ],
+    [
+     "JOB 18",
+     "JOB 19",
+     "COL 1"
+    ],
+    [
+     "JOB 20",
+     "JOB 21",
+     "JOB 22",
+     "COL 2"
+    ],
+    [
+     "JOB 23",
+     "JOB 24",
+     "COL 3"
+    ],
+    [
+     "JOB 25",
+     "JOB 26",
+     "JOB 27",
+     "COL 4"
+    ],
+    [
+     "JOB 28",
+     "JOB 29",
+     "1TH 1"
+    ],
+    [
+     "JOB 30",
+     "JOB 31",
+     "JOB 32",
+     "1TH 2"
+    ],
+    [
+     "JOB 33",
+     "JOB 34",
+     "1TH 3"
+    ],
+    [
+     "JOB 35",
+     "JOB 36",
+     "JOB 37",
+     "1TH 4"
+    ],
+    [
+     "JOB 38",
+     "JOB 39",
+     "1TH 5"
+    ],
+    [
+     "JOB 40",
+     "JOB 41",
+     "JOB 42",
+     "2TH 1"
+    ],
+    [
+     "PSA 1",
+     "PSA 2",
+     "PSA 3",
+     "2TH 2"
+    ],
+    [
+     "PSA 4",
+     "PSA 5",
+     "2TH 3"
+    ],
+    [
+     "PSA 6",
+     "PSA 7",
+     "PSA 8",
+     "1TI 1"
+    ],
+    [
+     "PSA 9",
+     "PSA 10",
+     "1TI 2"
+    ],
+    [
+     "PSA 11",
+     "PSA 12",
+     "PSA 13",
+     "1TI 3"
+    ],
+    [
+     "PSA 14",
+     "PSA 15",
+     "1TI 4"
+    ],
+    [
+     "PSA 16",
+     "PSA 17",
+     "PSA 18",
+     "1TI 5"
+    ],
+    [
+     "PSA 19",
+     "PSA 20",
+     "1TI 6"
+    ],
+    [
+     "PSA 21",
+     "PSA 22",
+     "PSA 23",
+     "2TI 1"
+    ],
+    [
+     "PSA 24",
+     "PSA 25",
+     "2TI 2"
+    ],
+    [
+     "PSA 26",
+     "PSA 27",
+     "PSA 28",
+     "2TI 3"
+    ],
+    [
+     "PSA 29",
+     "PSA 30",
+     "PSA 31",
+     "2TI 4"
+    ],
+    [
+     "PSA 32",
+     "PSA 33",
+     "TIT 1"
+    ],
+    [
+     "PSA 34",
+     "PSA 35",
+     "PSA 36",
+     "TIT 2"
+    ],
+    [
+     "PSA 37",
+     "PSA 38",
+     "TIT 3"
+    ],
+    [
+     "PSA 39",
+     "PSA 40",
+     "PSA 41",
+     "PHM 1"
+    ],
+    [
+     "PSA 42",
+     "PSA 43",
+     "HEB 1"
+    ],
+    [
+     "PSA 44",
+     "PSA 45",
+     "PSA 46",
+     "HEB 2"
+    ],
+    [
+     "PSA 47",
+     "PSA 48",
+     "HEB 3"
+    ],
+    [
+     "PSA 49",
+     "PSA 50",
+     "PSA 51",
+     "HEB 4"
+    ],
+    [
+     "PSA 52",
+     "PSA 53",
+     "HEB 5"
+    ],
+    [
+     "PSA 54",
+     "PSA 55",
+     "PSA 56",
+     "HEB 6"
+    ],
+    [
+     "PSA 57",
+     "PSA 58",
+     "PSA 59",
+     "HEB 7"
+    ],
+    [
+     "PSA 60",
+     "PSA 61",
+     "HEB 8"
+    ],
+    [
+     "PSA 62",
+     "PSA 63",
+     "PSA 64",
+     "HEB 9"
+    ],
+    [
+     "PSA 65",
+     "PSA 66",
+     "HEB 10"
+    ],
+    [
+     "PSA 67",
+     "PSA 68",
+     "PSA 69",
+     "HEB 11"
+    ],
+    [
+     "PSA 70",
+     "PSA 71",
+     "HEB 12"
+    ],
+    [
+     "PSA 72",
+     "PSA 73",
+     "PSA 74",
+     "HEB 13"
+    ],
+    [
+     "PSA 75",
+     "PSA 76",
+     "JAS 1"
+    ],
+    [
+     "PSA 77",
+     "PSA 78",
+     "PSA 79",
+     "JAS 2"
+    ],
+    [
+     "PSA 80",
+     "PSA 81",
+     "JAS 3"
+    ],
+    [
+     "PSA 82",
+     "PSA 83",
+     "PSA 84",
+     "JAS 4"
+    ],
+    [
+     "PSA 85",
+     "PSA 86",
+     "PSA 87",
+     "JAS 5"
+    ],
+    [
+     "PSA 88",
+     "PSA 89",
+     "1PE 1"
+    ],
+    [
+     "PSA 90",
+     "PSA 91",
+     "PSA 92",
+     "1PE 2"
+    ],
+    [
+     "PSA 93",
+     "PSA 94",
+     "1PE 3"
+    ],
+    [
+     "PSA 95",
+     "PSA 96",
+     "PSA 97",
+     "1PE 4"
+    ],
+    [
+     "PSA 98",
+     "PSA 99",
+     "1PE 5"
+    ],
+    [
+     "PSA 100",
+     "PSA 101",
+     "PSA 102",
+     "2PE 1"
+    ],
+    [
+     "PSA 103",
+     "PSA 104",
+     "2PE 2"
+    ],
+    [
+     "PSA 105",
+     "PSA 106",
+     "PSA 107",
+     "2PE 3"
+    ],
+    [
+     "PSA 108",
+     "PSA 109",
+     "1JN 1"
+    ],
+    [
+     "PSA 110",
+     "PSA 111",
+     "PSA 112",
+     "1JN 2"
+    ],
+    [
+     "PSA 113",
+     "PSA 114",
+     "PSA 115",
+     "1JN 3"
+    ],
+    [
+     "PSA 116",
+     "PSA 117",
+     "1JN 4"
+    ],
+    [
+     "PSA 118",
+     "PSA 119",
+     "PSA 120",
+     "1JN 5"
+    ],
+    [
+     "PSA 121",
+     "PSA 122",
+     "2JN 1"
+    ],
+    [
+     "PSA 123",
+     "PSA 124",
+     "PSA 125",
+     "3JN 1"
+    ],
+    [
+     "PSA 126",
+     "PSA 127",
+     "JUD 1"
+    ],
+    [
+     "PSA 128",
+     "PSA 129",
+     "PSA 130",
+     "REV 1"
+    ],
+    [
+     "PSA 131",
+     "PSA 132",
+     "REV 2"
+    ],
+    [
+     "PSA 133",
+     "PSA 134",
+     "PSA 135",
+     "REV 3"
+    ],
+    [
+     "PSA 136",
+     "PSA 137",
+     "REV 4"
+    ],
+    [
+     "PSA 138",
+     "PSA 139",
+     "PSA 140",
+     "REV 5"
+    ],
+    [
+     "PSA 141",
+     "PSA 142",
+     "PSA 143",
+     "REV 6"
+    ],
+    [
+     "PSA 144",
+     "PSA 145",
+     "REV 7"
+    ],
+    [
+     "PSA 146",
+     "PSA 147",
+     "PSA 148",
+     "REV 8"
+    ],
+    [
+     "PSA 149",
+     "PSA 150",
+     "REV 9"
+    ],
+    [
+     "PRO 1",
+     "PRO 2",
+     "PRO 3",
+     "REV 10"
+    ],
+    [
+     "PRO 4",
+     "PRO 5",
+     "REV 11"
+    ],
+    [
+     "PRO 6",
+     "PRO 7",
+     "PRO 8",
+     "REV 12"
+    ],
+    [
+     "PRO 9",
+     "PRO 10",
+     "REV 13"
+    ],
+    [
+     "PRO 11",
+     "PRO 12",
+     "PRO 13",
+     "REV 14"
+    ],
+    [
+     "PRO 14",
+     "PRO 15",
+     "REV 15"
+    ],
+    [
+     "PRO 16",
+     "PRO 17",
+     "PRO 18",
+     "REV 16"
+    ],
+    [
+     "PRO 19",
+     "PRO 20",
+     "PRO 21",
+     "REV 17"
+    ],
+    [
+     "PRO 22",
+     "PRO 23",
+     "REV 18"
+    ],
+    [
+     "PRO 24",
+     "PRO 25",
+     "PRO 26",
+     "REV 19"
+    ],
+    [
+     "PRO 27",
+     "PRO 28",
+     "REV 20"
+    ],
+    [
+     "PRO 29",
+     "PRO 30",
+     "PRO 31",
+     "REV 21"
+    ],
+    [
+     "ECC 1",
+     "ECC 2",
+     "REV 22"
+    ],
+    [
+     "ECC 3",
+     "ECC 4",
+     "ECC 5",
+     "PSA 1"
+    ],
+    [
+     "ECC 6",
+     "ECC 7",
+     "PSA 2"
+    ],
+    [
+     "ECC 8",
+     "ECC 9",
+     "ECC 10",
+     "PSA 3"
+    ],
+    [
+     "ECC 11",
+     "ECC 12",
+     "PSA 4"
+    ],
+    [
+     "SNG 1",
+     "SNG 2",
+     "SNG 3",
+     "PSA 5"
+    ],
+    [
+     "SNG 4",
+     "SNG 5",
+     "SNG 6",
+     "PSA 6"
+    ],
+    [
+     "SNG 7",
+     "SNG 8",
+     "PSA 7"
+    ],
+    [
+     "ISA 1",
+     "ISA 2",
+     "ISA 3",
+     "PSA 8"
+    ],
+    [
+     "ISA 4",
+     "ISA 5",
+     "PSA 9"
+    ],
+    [
+     "ISA 6",
+     "ISA 7",
+     "ISA 8",
+     "PSA 10"
+    ],
+    [
+     "ISA 9",
+     "ISA 10",
+     "PSA 11"
+    ],
+    [
+     "ISA 11",
+     "ISA 12",
+     "ISA 13",
+     "PSA 12"
+    ],
+    [
+     "ISA 14",
+     "ISA 15",
+     "PSA 13"
+    ],
+    [
+     "ISA 16",
+     "ISA 17",
+     "ISA 18",
+     "PSA 14"
+    ],
+    [
+     "ISA 19",
+     "ISA 20",
+     "PSA 15"
+    ],
+    [
+     "ISA 21",
+     "ISA 22",
+     "ISA 23",
+     "PSA 16"
+    ],
+    [
+     "ISA 24",
+     "ISA 25",
+     "ISA 26",
+     "PSA 17"
+    ],
+    [
+     "ISA 27",
+     "ISA 28",
+     "PSA 18"
+    ],
+    [
+     "ISA 29",
+     "ISA 30",
+     "ISA 31",
+     "PSA 19"
+    ],
+    [
+     "ISA 32",
+     "ISA 33",
+     "PSA 20"
+    ],
+    [
+     "ISA 34",
+     "ISA 35",
+     "ISA 36",
+     "PSA 21"
+    ],
+    [
+     "ISA 37",
+     "ISA 38",
+     "PSA 22"
+    ],
+    [
+     "ISA 39",
+     "ISA 40",
+     "ISA 41",
+     "PSA 23"
+    ],
+    [
+     "ISA 42",
+     "ISA 43",
+     "PSA 24"
+    ],
+    [
+     "ISA 44",
+     "ISA 45",
+     "ISA 46",
+     "PSA 25"
+    ],
+    [
+     "ISA 47",
+     "ISA 48",
+     "PSA 26"
+    ],
+    [
+     "ISA 49",
+     "ISA 50",
+     "ISA 51",
+     "PSA 27"
+    ],
+    [
+     "ISA 52",
+     "ISA 53",
+     "ISA 54",
+     "PSA 28"
+    ],
+    [
+     "ISA 55",
+     "ISA 56",
+     "PSA 29"
+    ],
+    [
+     "ISA 57",
+     "ISA 58",
+     "ISA 59",
+     "PSA 30"
+    ],
+    [
+     "ISA 60",
+     "ISA 61",
+     "PSA 31"
+    ],
+    [
+     "ISA 62",
+     "ISA 63",
+     "ISA 64",
+     "PSA 32"
+    ],
+    [
+     "ISA 65",
+     "ISA 66",
+     "PSA 33"
+    ],
+    [
+     "JER 1",
+     "JER 2",
+     "JER 3",
+     "PSA 34"
+    ],
+    [
+     "JER 4",
+     "JER 5",
+     "PSA 35"
+    ],
+    [
+     "JER 6",
+     "JER 7",
+     "JER 8",
+     "PSA 36"
+    ],
+    [
+     "JER 9",
+     "JER 10",
+     "PSA 37"
+    ],
+    [
+     "JER 11",
+     "JER 12",
+     "JER 13",
+     "PSA 38"
+    ],
+    [
+     "JER 14",
+     "JER 15",
+     "JER 16",
+     "PSA 39"
+    ],
+    [
+     "JER 17",
+     "JER 18",
+     "PSA 40"
+    ],
+    [
+     "JER 19",
+     "JER 20",
+     "JER 21",
+     "PSA 41"
+    ],
+    [
+     "JER 22",
+     "JER 23",
+     "PSA 42"
+    ],
+    [
+     "JER 24",
+     "JER 25",
+     "JER 26",
+     "PSA 43"
+    ],
+    [
+     "JER 27",
+     "JER 28",
+     "PSA 44"
+    ],
+    [
+     "JER 29",
+     "JER 30",
+     "JER 31",
+     "PSA 45"
+    ],
+    [
+     "JER 32",
+     "JER 33",
+     "PSA 46"
+    ],
+    [
+     "JER 34",
+     "JER 35",
+     "JER 36",
+     "PSA 47"
+    ],
+    [
+     "JER 37",
+     "JER 38",
+     "PSA 48"
+    ],
+    [
+     "JER 39",
+     "JER 40",
+     "JER 41",
+     "PSA 49"
+    ],
+    [
+     "JER 42",
+     "JER 43",
+     "JER 44",
+     "PSA 50"
+    ],
+    [
+     "JER 45",
+     "JER 46",
+     "PSA 51"
+    ],
+    [
+     "JER 47",
+     "JER 48",
+     "JER 49",
+     "PSA 52"
+    ],
+    [
+     "JER 50",
+     "JER 51",
+     "PSA 53"
+    ],
+    [
+     "JER 52",
+     "LAM 1",
+     "LAM 2",
+     "PSA 54"
+    ],
+    [
+     "LAM 3",
+     "LAM 4",
+     "PSA 55"
+    ],
+    [
+     "LAM 5",
+     "EZK 1",
+     "EZK 2",
+     "PSA 56"
+    ],
+    [
+     "EZK 3",
+     "EZK 4",
+     "PSA 57"
+    ],
+    [
+     "EZK 5",
+     "EZK 6",
+     "EZK 7",
+     "PSA 58"
+    ],
+    [
+     "EZK 8",
+     "EZK 9",
+     "PSA 59"
+    ],
+    [
+     "EZK 10",
+     "EZK 11",
+     "EZK 12",
+     "PSA 60"
+    ],
+    [
+     "EZK 13",
+     "EZK 14",
+     "EZK 15",
+     "PSA 61"
+    ],
+    [
+     "EZK 16",
+     "EZK 17",
+     "PSA 62"
+    ],
+    [
+     "EZK 18",
+     "EZK 19",
+     "EZK 20",
+     "PSA 63"
+    ],
+    [
+     "EZK 21",
+     "EZK 22",
+     "PSA 64"
+    ],
+    [
+     "EZK 23",
+     "EZK 24",
+     "EZK 25",
+     "PSA 65"
+    ],
+    [
+     "EZK 26",
+     "EZK 27",
+     "PSA 66"
+    ],
+    [
+     "EZK 28",
+     "EZK 29",
+     "EZK 30",
+     "PSA 67"
+    ],
+    [
+     "EZK 31",
+     "EZK 32",
+     "PSA 68"
+    ],
+    [
+     "EZK 33",
+     "EZK 34",
+     "EZK 35",
+     "PSA 69"
+    ],
+    [
+     "EZK 36",
+     "EZK 37",
+     "PSA 70"
+    ],
+    [
+     "EZK 38",
+     "EZK 39",
+     "EZK 40",
+     "PSA 71"
+    ],
+    [
+     "EZK 41",
+     "EZK 42",
+     "EZK 43",
+     "PSA 72"
+    ],
+    [
+     "EZK 44",
+     "EZK 45",
+     "PSA 73"
+    ],
+    [
+     "EZK 46",
+     "EZK 47",
+     "EZK 48",
+     "PSA 74"
+    ],
+    [
+     "DAN 1",
+     "DAN 2",
+     "PRO 1"
+    ],
+    [
+     "DAN 3",
+     "DAN 4",
+     "DAN 5",
+     "PRO 2"
+    ],
+    [
+     "DAN 6",
+     "DAN 7",
+     "PRO 3"
+    ],
+    [
+     "DAN 8",
+     "DAN 9",
+     "DAN 10",
+     "PRO 4"
+    ],
+    [
+     "DAN 11",
+     "DAN 12",
+     "PRO 5"
+    ],
+    [
+     "HOS 1",
+     "HOS 2",
+     "HOS 3",
+     "PRO 6"
+    ],
+    [
+     "HOS 4",
+     "HOS 5",
+     "PRO 7"
+    ],
+    [
+     "HOS 6",
+     "HOS 7",
+     "HOS 8",
+     "PRO 8"
+    ],
+    [
+     "HOS 9",
+     "HOS 10",
+     "HOS 11",
+     "PRO 9"
+    ],
+    [
+     "HOS 12",
+     "HOS 13",
+     "PRO 10"
+    ],
+    [
+     "HOS 14",
+     "JOL 1",
+     "JOL 2",
+     "PRO 11"
+    ],
+    [
+     "JOL 3",
+     "AMO 1",
+     "PRO 12"
+    ],
+    [
+     "AMO 2",
+     "AMO 3",
+     "AMO 4",
+     "PRO 13"
+    ],
+    [
+     "AMO 5",
+     "AMO 6",
+     "PRO 14"
+    ],
+    [
+     "AMO 7",
+     "AMO 8",
+     "AMO 9",
+     "PRO 15"
+    ],
+    [
+     "OBA 1",
+     "JON 1",
+     "PRO 16"
+    ],
+    [
+     "JON 2",
+     "JON 3",
+     "JON 4",
+     "PRO 17"
+    ],
+    [
+     "MIC 1",
+     "MIC 2",
+     "PRO 18"
+    ],
+    [
+     "MIC 3",
+     "MIC 4",
+     "MIC 5",
+     "PRO 19"
+    ],
+    [
+     "MIC 6",
+     "MIC 7",
+     "NAM 1",
+     "PRO 20"
+    ],
+    [
+     "NAM 2",
+     "NAM 3",
+     "PRO 21"
+    ],
+    [
+     "HAB 1",
+     "HAB 2",
+     "HAB 3",
+     "PRO 22"
+    ],
+    [
+     "ZEP 1",
+     "ZEP 2",
+     "PRO 23"
+    ],
+    [
+     "ZEP 3",
+     "HAG 1",
+     "HAG 2",
+     "PRO 24"
+    ],
+    [
+     "ZEC 1",
+     "ZEC 2",
+     "PRO 25"
+    ],
+    [
+     "ZEC 3",
+     "ZEC 4",
+     "ZEC 5",
+     "PRO 26"
+    ],
+    [
+     "ZEC 6",
+     "ZEC 7",
+     "PRO 27"
+    ],
+    [
+     "ZEC 8",
+     "ZEC 9",
+     "ZEC 10",
+     "PRO 28"
+    ],
+    [
+     "ZEC 11",
+     "ZEC 12",
+     "PRO 29"
+    ],
+    [
+     "ZEC 13",
+     "ZEC 14",
+     "MAL 1",
+     "PRO 30"
+    ],
+    [
+     "MAL 2",
+     "MAL 3",
+     "MAL 4",
+     "PRO 31"
+    ]
+   ]
+  },
+  {
+   "id": "nt-90",
+   "category": "whole-bible",
+   "title": "New Testament in 90 Days",
+   "summary": "Read the entire New Testament in three months, about three chapters a day.",
+   "colors": [
+    "3B3340",
+    "A0836C"
+   ],
+   "days": [
+    [
+     "MAT 1",
+     "MAT 2"
+    ],
+    [
+     "MAT 3",
+     "MAT 4",
+     "MAT 5"
+    ],
+    [
+     "MAT 6",
+     "MAT 7",
+     "MAT 8"
+    ],
+    [
+     "MAT 9",
+     "MAT 10",
+     "MAT 11"
+    ],
+    [
+     "MAT 12",
+     "MAT 13",
+     "MAT 14"
+    ],
+    [
+     "MAT 15",
+     "MAT 16",
+     "MAT 17"
+    ],
+    [
+     "MAT 18",
+     "MAT 19",
+     "MAT 20"
+    ],
+    [
+     "MAT 21",
+     "MAT 22",
+     "MAT 23"
+    ],
+    [
+     "MAT 24",
+     "MAT 25",
+     "MAT 26"
+    ],
+    [
+     "MAT 27",
+     "MAT 28"
+    ],
+    [
+     "MRK 1",
+     "MRK 2",
+     "MRK 3"
+    ],
+    [
+     "MRK 4",
+     "MRK 5",
+     "MRK 6"
+    ],
+    [
+     "MRK 7",
+     "MRK 8",
+     "MRK 9"
+    ],
+    [
+     "MRK 10",
+     "MRK 11",
+     "MRK 12"
+    ],
+    [
+     "MRK 13",
+     "MRK 14",
+     "MRK 15"
+    ],
+    [
+     "MRK 16",
+     "LUK 1",
+     "LUK 2"
+    ],
+    [
+     "LUK 3",
+     "LUK 4",
+     "LUK 5"
+    ],
+    [
+     "LUK 6",
+     "LUK 7",
+     "LUK 8"
+    ],
+    [
+     "LUK 9",
+     "LUK 10"
+    ],
+    [
+     "LUK 11",
+     "LUK 12",
+     "LUK 13"
+    ],
+    [
+     "LUK 14",
+     "LUK 15",
+     "LUK 16"
+    ],
+    [
+     "LUK 17",
+     "LUK 18",
+     "LUK 19"
+    ],
+    [
+     "LUK 20",
+     "LUK 21",
+     "LUK 22"
+    ],
+    [
+     "LUK 23",
+     "LUK 24",
+     "JHN 1"
+    ],
+    [
+     "JHN 2",
+     "JHN 3",
+     "JHN 4"
+    ],
+    [
+     "JHN 5",
+     "JHN 6",
+     "JHN 7"
+    ],
+    [
+     "JHN 8",
+     "JHN 9",
+     "JHN 10"
+    ],
+    [
+     "JHN 11",
+     "JHN 12"
+    ],
+    [
+     "JHN 13",
+     "JHN 14",
+     "JHN 15"
+    ],
+    [
+     "JHN 16",
+     "JHN 17",
+     "JHN 18"
+    ],
+    [
+     "JHN 19",
+     "JHN 20",
+     "JHN 21"
+    ],
+    [
+     "ACT 1",
+     "ACT 2",
+     "ACT 3"
+    ],
+    [
+     "ACT 4",
+     "ACT 5",
+     "ACT 6"
+    ],
+    [
+     "ACT 7",
+     "ACT 8",
+     "ACT 9"
+    ],
+    [
+     "ACT 10",
+     "ACT 11",
+     "ACT 12"
+    ],
+    [
+     "ACT 13",
+     "ACT 14",
+     "ACT 15"
+    ],
+    [
+     "ACT 16",
+     "ACT 17"
+    ],
+    [
+     "ACT 18",
+     "ACT 19",
+     "ACT 20"
+    ],
+    [
+     "ACT 21",
+     "ACT 22",
+     "ACT 23"
+    ],
+    [
+     "ACT 24",
+     "ACT 25",
+     "ACT 26"
+    ],
+    [
+     "ACT 27",
+     "ACT 28",
+     "ROM 1"
+    ],
+    [
+     "ROM 2",
+     "ROM 3",
+     "ROM 4"
+    ],
+    [
+     "ROM 5",
+     "ROM 6",
+     "ROM 7"
+    ],
+    [
+     "ROM 8",
+     "ROM 9",
+     "ROM 10"
+    ],
+    [
+     "ROM 11",
+     "ROM 12",
+     "ROM 13"
+    ],
+    [
+     "ROM 14",
+     "ROM 15"
+    ],
+    [
+     "ROM 16",
+     "1CO 1",
+     "1CO 2"
+    ],
+    [
+     "1CO 3",
+     "1CO 4",
+     "1CO 5"
+    ],
+    [
+     "1CO 6",
+     "1CO 7",
+     "1CO 8"
+    ],
+    [
+     "1CO 9",
+     "1CO 10",
+     "1CO 11"
+    ],
+    [
+     "1CO 12",
+     "1CO 13",
+     "1CO 14"
+    ],
+    [
+     "1CO 15",
+     "1CO 16",
+     "2CO 1"
+    ],
+    [
+     "2CO 2",
+     "2CO 3",
+     "2CO 4"
+    ],
+    [
+     "2CO 5",
+     "2CO 6",
+     "2CO 7"
+    ],
+    [
+     "2CO 8",
+     "2CO 9"
+    ],
+    [
+     "2CO 10",
+     "2CO 11",
+     "2CO 12"
+    ],
+    [
+     "2CO 13",
+     "GAL 1",
+     "GAL 2"
+    ],
+    [
+     "GAL 3",
+     "GAL 4",
+     "GAL 5"
+    ],
+    [
+     "GAL 6",
+     "EPH 1",
+     "EPH 2"
+    ],
+    [
+     "EPH 3",
+     "EPH 4",
+     "EPH 5"
+    ],
+    [
+     "EPH 6",
+     "PHP 1",
+     "PHP 2"
+    ],
+    [
+     "PHP 3",
+     "PHP 4",
+     "COL 1"
+    ],
+    [
+     "COL 2",
+     "COL 3",
+     "COL 4"
+    ],
+    [
+     "1TH 1",
+     "1TH 2"
+    ],
+    [
+     "1TH 3",
+     "1TH 4",
+     "1TH 5"
+    ],
+    [
+     "2TH 1",
+     "2TH 2",
+     "2TH 3"
+    ],
+    [
+     "1TI 1",
+     "1TI 2",
+     "1TI 3"
+    ],
+    [
+     "1TI 4",
+     "1TI 5",
+     "1TI 6"
+    ],
+    [
+     "2TI 1",
+     "2TI 2",
+     "2TI 3"
+    ],
+    [
+     "2TI 4",
+     "TIT 1",
+     "TIT 2"
+    ],
+    [
+     "TIT 3",
+     "PHM 1",
+     "HEB 1"
+    ],
+    [
+     "HEB 2",
+     "HEB 3",
+     "HEB 4"
+    ],
+    [
+     "HEB 5",
+     "HEB 6"
+    ],
+    [
+     "HEB 7",
+     "HEB 8",
+     "HEB 9"
+    ],
+    [
+     "HEB 10",
+     "HEB 11",
+     "HEB 12"
+    ],
+    [
+     "HEB 13",
+     "JAS 1",
+     "JAS 2"
+    ],
+    [
+     "JAS 3",
+     "JAS 4",
+     "JAS 5"
+    ],
+    [
+     "1PE 1",
+     "1PE 2",
+     "1PE 3"
+    ],
+    [
+     "1PE 4",
+     "1PE 5",
+     "2PE 1"
+    ],
+    [
+     "2PE 2",
+     "2PE 3",
+     "1JN 1"
+    ],
+    [
+     "1JN 2",
+     "1JN 3",
+     "1JN 4"
+    ],
+    [
+     "1JN 5",
+     "2JN 1"
+    ],
+    [
+     "3JN 1",
+     "JUD 1",
+     "REV 1"
+    ],
+    [
+     "REV 2",
+     "REV 3",
+     "REV 4"
+    ],
+    [
+     "REV 5",
+     "REV 6",
+     "REV 7"
+    ],
+    [
+     "REV 8",
+     "REV 9",
+     "REV 10"
+    ],
+    [
+     "REV 11",
+     "REV 12",
+     "REV 13"
+    ],
+    [
+     "REV 14",
+     "REV 15",
+     "REV 16"
+    ],
+    [
+     "REV 17",
+     "REV 18",
+     "REV 19"
+    ],
+    [
+     "REV 20",
+     "REV 21",
+     "REV 22"
+    ]
+   ]
+  },
+  {
+   "id": "gospels-89",
+   "category": "gospels",
+   "title": "All Four Gospels",
+   "summary": "Matthew, Mark, Luke, and John \u2014 one chapter a day with Jesus.",
+   "colors": [
+    "2F3D4C",
+    "B59268"
+   ],
+   "days": [
+    [
+     "MAT 1"
+    ],
+    [
+     "MAT 2"
+    ],
+    [
+     "MAT 3"
+    ],
+    [
+     "MAT 4"
+    ],
+    [
+     "MAT 5"
+    ],
+    [
+     "MAT 6"
+    ],
+    [
+     "MAT 7"
+    ],
+    [
+     "MAT 8"
+    ],
+    [
+     "MAT 9"
+    ],
+    [
+     "MAT 10"
+    ],
+    [
+     "MAT 11"
+    ],
+    [
+     "MAT 12"
+    ],
+    [
+     "MAT 13"
+    ],
+    [
+     "MAT 14"
+    ],
+    [
+     "MAT 15"
+    ],
+    [
+     "MAT 16"
+    ],
+    [
+     "MAT 17"
+    ],
+    [
+     "MAT 18"
+    ],
+    [
+     "MAT 19"
+    ],
+    [
+     "MAT 20"
+    ],
+    [
+     "MAT 21"
+    ],
+    [
+     "MAT 22"
+    ],
+    [
+     "MAT 23"
+    ],
+    [
+     "MAT 24"
+    ],
+    [
+     "MAT 25"
+    ],
+    [
+     "MAT 26"
+    ],
+    [
+     "MAT 27"
+    ],
+    [
+     "MAT 28"
+    ],
+    [
+     "MRK 1"
+    ],
+    [
+     "MRK 2"
+    ],
+    [
+     "MRK 3"
+    ],
+    [
+     "MRK 4"
+    ],
+    [
+     "MRK 5"
+    ],
+    [
+     "MRK 6"
+    ],
+    [
+     "MRK 7"
+    ],
+    [
+     "MRK 8"
+    ],
+    [
+     "MRK 9"
+    ],
+    [
+     "MRK 10"
+    ],
+    [
+     "MRK 11"
+    ],
+    [
+     "MRK 12"
+    ],
+    [
+     "MRK 13"
+    ],
+    [
+     "MRK 14"
+    ],
+    [
+     "MRK 15"
+    ],
+    [
+     "MRK 16"
+    ],
+    [
+     "LUK 1"
+    ],
+    [
+     "LUK 2"
+    ],
+    [
+     "LUK 3"
+    ],
+    [
+     "LUK 4"
+    ],
+    [
+     "LUK 5"
+    ],
+    [
+     "LUK 6"
+    ],
+    [
+     "LUK 7"
+    ],
+    [
+     "LUK 8"
+    ],
+    [
+     "LUK 9"
+    ],
+    [
+     "LUK 10"
+    ],
+    [
+     "LUK 11"
+    ],
+    [
+     "LUK 12"
+    ],
+    [
+     "LUK 13"
+    ],
+    [
+     "LUK 14"
+    ],
+    [
+     "LUK 15"
+    ],
+    [
+     "LUK 16"
+    ],
+    [
+     "LUK 17"
+    ],
+    [
+     "LUK 18"
+    ],
+    [
+     "LUK 19"
+    ],
+    [
+     "LUK 20"
+    ],
+    [
+     "LUK 21"
+    ],
+    [
+     "LUK 22"
+    ],
+    [
+     "LUK 23"
+    ],
+    [
+     "LUK 24"
+    ],
+    [
+     "JHN 1"
+    ],
+    [
+     "JHN 2"
+    ],
+    [
+     "JHN 3"
+    ],
+    [
+     "JHN 4"
+    ],
+    [
+     "JHN 5"
+    ],
+    [
+     "JHN 6"
+    ],
+    [
+     "JHN 7"
+    ],
+    [
+     "JHN 8"
+    ],
+    [
+     "JHN 9"
+    ],
+    [
+     "JHN 10"
+    ],
+    [
+     "JHN 11"
+    ],
+    [
+     "JHN 12"
+    ],
+    [
+     "JHN 13"
+    ],
+    [
+     "JHN 14"
+    ],
+    [
+     "JHN 15"
+    ],
+    [
+     "JHN 16"
+    ],
+    [
+     "JHN 17"
+    ],
+    [
+     "JHN 18"
+    ],
+    [
+     "JHN 19"
+    ],
+    [
+     "JHN 20"
+    ],
+    [
+     "JHN 21"
+    ]
+   ]
+  },
+  {
+   "id": "psalms-150",
+   "category": "whole-bible",
+   "title": "The Book of Psalms",
+   "summary": "Pray one psalm a day through the entire songbook of Scripture.",
+   "colors": [
+    "2E4239",
+    "88A692"
+   ],
+   "days": [
+    [
+     "PSA 1"
+    ],
+    [
+     "PSA 2"
+    ],
+    [
+     "PSA 3"
+    ],
+    [
+     "PSA 4"
+    ],
+    [
+     "PSA 5"
+    ],
+    [
+     "PSA 6"
+    ],
+    [
+     "PSA 7"
+    ],
+    [
+     "PSA 8"
+    ],
+    [
+     "PSA 9"
+    ],
+    [
+     "PSA 10"
+    ],
+    [
+     "PSA 11"
+    ],
+    [
+     "PSA 12"
+    ],
+    [
+     "PSA 13"
+    ],
+    [
+     "PSA 14"
+    ],
+    [
+     "PSA 15"
+    ],
+    [
+     "PSA 16"
+    ],
+    [
+     "PSA 17"
+    ],
+    [
+     "PSA 18"
+    ],
+    [
+     "PSA 19"
+    ],
+    [
+     "PSA 20"
+    ],
+    [
+     "PSA 21"
+    ],
+    [
+     "PSA 22"
+    ],
+    [
+     "PSA 23"
+    ],
+    [
+     "PSA 24"
+    ],
+    [
+     "PSA 25"
+    ],
+    [
+     "PSA 26"
+    ],
+    [
+     "PSA 27"
+    ],
+    [
+     "PSA 28"
+    ],
+    [
+     "PSA 29"
+    ],
+    [
+     "PSA 30"
+    ],
+    [
+     "PSA 31"
+    ],
+    [
+     "PSA 32"
+    ],
+    [
+     "PSA 33"
+    ],
+    [
+     "PSA 34"
+    ],
+    [
+     "PSA 35"
+    ],
+    [
+     "PSA 36"
+    ],
+    [
+     "PSA 37"
+    ],
+    [
+     "PSA 38"
+    ],
+    [
+     "PSA 39"
+    ],
+    [
+     "PSA 40"
+    ],
+    [
+     "PSA 41"
+    ],
+    [
+     "PSA 42"
+    ],
+    [
+     "PSA 43"
+    ],
+    [
+     "PSA 44"
+    ],
+    [
+     "PSA 45"
+    ],
+    [
+     "PSA 46"
+    ],
+    [
+     "PSA 47"
+    ],
+    [
+     "PSA 48"
+    ],
+    [
+     "PSA 49"
+    ],
+    [
+     "PSA 50"
+    ],
+    [
+     "PSA 51"
+    ],
+    [
+     "PSA 52"
+    ],
+    [
+     "PSA 53"
+    ],
+    [
+     "PSA 54"
+    ],
+    [
+     "PSA 55"
+    ],
+    [
+     "PSA 56"
+    ],
+    [
+     "PSA 57"
+    ],
+    [
+     "PSA 58"
+    ],
+    [
+     "PSA 59"
+    ],
+    [
+     "PSA 60"
+    ],
+    [
+     "PSA 61"
+    ],
+    [
+     "PSA 62"
+    ],
+    [
+     "PSA 63"
+    ],
+    [
+     "PSA 64"
+    ],
+    [
+     "PSA 65"
+    ],
+    [
+     "PSA 66"
+    ],
+    [
+     "PSA 67"
+    ],
+    [
+     "PSA 68"
+    ],
+    [
+     "PSA 69"
+    ],
+    [
+     "PSA 70"
+    ],
+    [
+     "PSA 71"
+    ],
+    [
+     "PSA 72"
+    ],
+    [
+     "PSA 73"
+    ],
+    [
+     "PSA 74"
+    ],
+    [
+     "PSA 75"
+    ],
+    [
+     "PSA 76"
+    ],
+    [
+     "PSA 77"
+    ],
+    [
+     "PSA 78"
+    ],
+    [
+     "PSA 79"
+    ],
+    [
+     "PSA 80"
+    ],
+    [
+     "PSA 81"
+    ],
+    [
+     "PSA 82"
+    ],
+    [
+     "PSA 83"
+    ],
+    [
+     "PSA 84"
+    ],
+    [
+     "PSA 85"
+    ],
+    [
+     "PSA 86"
+    ],
+    [
+     "PSA 87"
+    ],
+    [
+     "PSA 88"
+    ],
+    [
+     "PSA 89"
+    ],
+    [
+     "PSA 90"
+    ],
+    [
+     "PSA 91"
+    ],
+    [
+     "PSA 92"
+    ],
+    [
+     "PSA 93"
+    ],
+    [
+     "PSA 94"
+    ],
+    [
+     "PSA 95"
+    ],
+    [
+     "PSA 96"
+    ],
+    [
+     "PSA 97"
+    ],
+    [
+     "PSA 98"
+    ],
+    [
+     "PSA 99"
+    ],
+    [
+     "PSA 100"
+    ],
+    [
+     "PSA 101"
+    ],
+    [
+     "PSA 102"
+    ],
+    [
+     "PSA 103"
+    ],
+    [
+     "PSA 104"
+    ],
+    [
+     "PSA 105"
+    ],
+    [
+     "PSA 106"
+    ],
+    [
+     "PSA 107"
+    ],
+    [
+     "PSA 108"
+    ],
+    [
+     "PSA 109"
+    ],
+    [
+     "PSA 110"
+    ],
+    [
+     "PSA 111"
+    ],
+    [
+     "PSA 112"
+    ],
+    [
+     "PSA 113"
+    ],
+    [
+     "PSA 114"
+    ],
+    [
+     "PSA 115"
+    ],
+    [
+     "PSA 116"
+    ],
+    [
+     "PSA 117"
+    ],
+    [
+     "PSA 118"
+    ],
+    [
+     "PSA 119"
+    ],
+    [
+     "PSA 120"
+    ],
+    [
+     "PSA 121"
+    ],
+    [
+     "PSA 122"
+    ],
+    [
+     "PSA 123"
+    ],
+    [
+     "PSA 124"
+    ],
+    [
+     "PSA 125"
+    ],
+    [
+     "PSA 126"
+    ],
+    [
+     "PSA 127"
+    ],
+    [
+     "PSA 128"
+    ],
+    [
+     "PSA 129"
+    ],
+    [
+     "PSA 130"
+    ],
+    [
+     "PSA 131"
+    ],
+    [
+     "PSA 132"
+    ],
+    [
+     "PSA 133"
+    ],
+    [
+     "PSA 134"
+    ],
+    [
+     "PSA 135"
+    ],
+    [
+     "PSA 136"
+    ],
+    [
+     "PSA 137"
+    ],
+    [
+     "PSA 138"
+    ],
+    [
+     "PSA 139"
+    ],
+    [
+     "PSA 140"
+    ],
+    [
+     "PSA 141"
+    ],
+    [
+     "PSA 142"
+    ],
+    [
+     "PSA 143"
+    ],
+    [
+     "PSA 144"
+    ],
+    [
+     "PSA 145"
+    ],
+    [
+     "PSA 146"
+    ],
+    [
+     "PSA 147"
+    ],
+    [
+     "PSA 148"
+    ],
+    [
+     "PSA 149"
+    ],
+    [
+     "PSA 150"
+    ]
+   ]
+  },
+  {
+   "id": "psalms-proverbs",
+   "category": "whole-bible",
+   "title": "Psalms & Proverbs in 30 Days",
+   "summary": "Five psalms and a chapter of Proverbs each day for a month.",
+   "colors": [
+    "473B2B",
+    "B89968"
+   ],
+   "days": [
+    [
+     "PSA 1",
+     "PSA 2",
+     "PSA 3",
+     "PSA 4",
+     "PSA 5",
+     "PRO 1"
+    ],
+    [
+     "PSA 6",
+     "PSA 7",
+     "PSA 8",
+     "PSA 9",
+     "PSA 10",
+     "PRO 2"
+    ],
+    [
+     "PSA 11",
+     "PSA 12",
+     "PSA 13",
+     "PSA 14",
+     "PSA 15",
+     "PRO 3"
+    ],
+    [
+     "PSA 16",
+     "PSA 17",
+     "PSA 18",
+     "PSA 19",
+     "PSA 20",
+     "PRO 4"
+    ],
+    [
+     "PSA 21",
+     "PSA 22",
+     "PSA 23",
+     "PSA 24",
+     "PSA 25",
+     "PRO 5"
+    ],
+    [
+     "PSA 26",
+     "PSA 27",
+     "PSA 28",
+     "PSA 29",
+     "PSA 30",
+     "PRO 6"
+    ],
+    [
+     "PSA 31",
+     "PSA 32",
+     "PSA 33",
+     "PSA 34",
+     "PSA 35",
+     "PRO 7"
+    ],
+    [
+     "PSA 36",
+     "PSA 37",
+     "PSA 38",
+     "PSA 39",
+     "PSA 40",
+     "PRO 8"
+    ],
+    [
+     "PSA 41",
+     "PSA 42",
+     "PSA 43",
+     "PSA 44",
+     "PSA 45",
+     "PRO 9"
+    ],
+    [
+     "PSA 46",
+     "PSA 47",
+     "PSA 48",
+     "PSA 49",
+     "PSA 50",
+     "PRO 10"
+    ],
+    [
+     "PSA 51",
+     "PSA 52",
+     "PSA 53",
+     "PSA 54",
+     "PSA 55",
+     "PRO 11"
+    ],
+    [
+     "PSA 56",
+     "PSA 57",
+     "PSA 58",
+     "PSA 59",
+     "PSA 60",
+     "PRO 12"
+    ],
+    [
+     "PSA 61",
+     "PSA 62",
+     "PSA 63",
+     "PSA 64",
+     "PSA 65",
+     "PRO 13"
+    ],
+    [
+     "PSA 66",
+     "PSA 67",
+     "PSA 68",
+     "PSA 69",
+     "PSA 70",
+     "PRO 14"
+    ],
+    [
+     "PSA 71",
+     "PSA 72",
+     "PSA 73",
+     "PSA 74",
+     "PSA 75",
+     "PRO 15"
+    ],
+    [
+     "PSA 76",
+     "PSA 77",
+     "PSA 78",
+     "PSA 79",
+     "PSA 80",
+     "PRO 16"
+    ],
+    [
+     "PSA 81",
+     "PSA 82",
+     "PSA 83",
+     "PSA 84",
+     "PSA 85",
+     "PRO 17"
+    ],
+    [
+     "PSA 86",
+     "PSA 87",
+     "PSA 88",
+     "PSA 89",
+     "PSA 90",
+     "PRO 18"
+    ],
+    [
+     "PSA 91",
+     "PSA 92",
+     "PSA 93",
+     "PSA 94",
+     "PSA 95",
+     "PRO 19"
+    ],
+    [
+     "PSA 96",
+     "PSA 97",
+     "PSA 98",
+     "PSA 99",
+     "PSA 100",
+     "PRO 20"
+    ],
+    [
+     "PSA 101",
+     "PSA 102",
+     "PSA 103",
+     "PSA 104",
+     "PSA 105",
+     "PRO 21"
+    ],
+    [
+     "PSA 106",
+     "PSA 107",
+     "PSA 108",
+     "PSA 109",
+     "PSA 110",
+     "PRO 22"
+    ],
+    [
+     "PSA 111",
+     "PSA 112",
+     "PSA 113",
+     "PSA 114",
+     "PSA 115",
+     "PRO 23"
+    ],
+    [
+     "PSA 116",
+     "PSA 117",
+     "PSA 118",
+     "PSA 119",
+     "PSA 120",
+     "PRO 24"
+    ],
+    [
+     "PSA 121",
+     "PSA 122",
+     "PSA 123",
+     "PSA 124",
+     "PSA 125",
+     "PRO 25"
+    ],
+    [
+     "PSA 126",
+     "PSA 127",
+     "PSA 128",
+     "PSA 129",
+     "PSA 130",
+     "PRO 26"
+    ],
+    [
+     "PSA 131",
+     "PSA 132",
+     "PSA 133",
+     "PSA 134",
+     "PSA 135",
+     "PRO 27"
+    ],
+    [
+     "PSA 136",
+     "PSA 137",
+     "PSA 138",
+     "PSA 139",
+     "PSA 140",
+     "PRO 28"
+    ],
+    [
+     "PSA 141",
+     "PSA 142",
+     "PSA 143",
+     "PSA 144",
+     "PSA 145",
+     "PRO 29"
+    ],
+    [
+     "PSA 146",
+     "PSA 147",
+     "PSA 148",
+     "PSA 149",
+     "PSA 150",
+     "PRO 30",
+     "PRO 31"
+    ]
+   ]
+  },
+  {
+   "id": "matthew",
+   "category": "gospels",
+   "title": "The Gospel of Matthew",
+   "summary": "The King and his kingdom, one chapter a day.",
+   "colors": [
+    "3A4154",
+    "96A4B8"
+   ],
+   "days": [
+    [
+     "MAT 1"
+    ],
+    [
+     "MAT 2"
+    ],
+    [
+     "MAT 3"
+    ],
+    [
+     "MAT 4"
+    ],
+    [
+     "MAT 5"
+    ],
+    [
+     "MAT 6"
+    ],
+    [
+     "MAT 7"
+    ],
+    [
+     "MAT 8"
+    ],
+    [
+     "MAT 9"
+    ],
+    [
+     "MAT 10"
+    ],
+    [
+     "MAT 11"
+    ],
+    [
+     "MAT 12"
+    ],
+    [
+     "MAT 13"
+    ],
+    [
+     "MAT 14"
+    ],
+    [
+     "MAT 15"
+    ],
+    [
+     "MAT 16"
+    ],
+    [
+     "MAT 17"
+    ],
+    [
+     "MAT 18"
+    ],
+    [
+     "MAT 19"
+    ],
+    [
+     "MAT 20"
+    ],
+    [
+     "MAT 21"
+    ],
+    [
+     "MAT 22"
+    ],
+    [
+     "MAT 23"
+    ],
+    [
+     "MAT 24"
+    ],
+    [
+     "MAT 25"
+    ],
+    [
+     "MAT 26"
+    ],
+    [
+     "MAT 27"
+    ],
+    [
+     "MAT 28"
+    ]
+   ]
+  },
+  {
+   "id": "luke",
+   "category": "gospels",
+   "title": "The Gospel of Luke",
+   "summary": "Good news of great joy for all people, in 24 days.",
+   "colors": [
+    "3D4B43",
+    "A8B59E"
+   ],
+   "days": [
+    [
+     "LUK 1"
+    ],
+    [
+     "LUK 2"
+    ],
+    [
+     "LUK 3"
+    ],
+    [
+     "LUK 4"
+    ],
+    [
+     "LUK 5"
+    ],
+    [
+     "LUK 6"
+    ],
+    [
+     "LUK 7"
+    ],
+    [
+     "LUK 8"
+    ],
+    [
+     "LUK 9"
+    ],
+    [
+     "LUK 10"
+    ],
+    [
+     "LUK 11"
+    ],
+    [
+     "LUK 12"
+    ],
+    [
+     "LUK 13"
+    ],
+    [
+     "LUK 14"
+    ],
+    [
+     "LUK 15"
+    ],
+    [
+     "LUK 16"
+    ],
+    [
+     "LUK 17"
+    ],
+    [
+     "LUK 18"
+    ],
+    [
+     "LUK 19"
+    ],
+    [
+     "LUK 20"
+    ],
+    [
+     "LUK 21"
+    ],
+    [
+     "LUK 22"
+    ],
+    [
+     "LUK 23"
+    ],
+    [
+     "LUK 24"
+    ]
+   ]
+  },
+  {
+   "id": "acts",
+   "category": "gospels",
+   "title": "The Book of Acts",
+   "summary": "The Spirit poured out and the early church sent to the nations.",
+   "colors": [
+    "4F372D",
+    "C28B6B"
+   ],
+   "days": [
+    [
+     "ACT 1"
+    ],
+    [
+     "ACT 2"
+    ],
+    [
+     "ACT 3"
+    ],
+    [
+     "ACT 4"
+    ],
+    [
+     "ACT 5"
+    ],
+    [
+     "ACT 6"
+    ],
+    [
+     "ACT 7"
+    ],
+    [
+     "ACT 8"
+    ],
+    [
+     "ACT 9"
+    ],
+    [
+     "ACT 10"
+    ],
+    [
+     "ACT 11"
+    ],
+    [
+     "ACT 12"
+    ],
+    [
+     "ACT 13"
+    ],
+    [
+     "ACT 14"
+    ],
+    [
+     "ACT 15"
+    ],
+    [
+     "ACT 16"
+    ],
+    [
+     "ACT 17"
+    ],
+    [
+     "ACT 18"
+    ],
+    [
+     "ACT 19"
+    ],
+    [
+     "ACT 20"
+    ],
+    [
+     "ACT 21"
+    ],
+    [
+     "ACT 22"
+    ],
+    [
+     "ACT 23"
+    ],
+    [
+     "ACT 24"
+    ],
+    [
+     "ACT 25"
+    ],
+    [
+     "ACT 26"
+    ],
+    [
+     "ACT 27"
+    ],
+    [
+     "ACT 28"
+    ]
+   ]
+  },
+  {
+   "id": "parables",
+   "category": "gospels",
+   "title": "Parables of Jesus",
+   "summary": "Seven stories Jesus told to reveal the kingdom of God.",
+   "colors": [
+    "534232",
+    "B89D7A"
+   ],
+   "days": [
+    [
+     "MAT 13:1-23"
+    ],
+    [
+     "LUK 10:25-37"
+    ],
+    [
+     "LUK 15:11-32"
+    ],
+    [
+     "MAT 13:31-46"
+    ],
+    [
+     "MAT 18:21-35"
+    ],
+    [
+     "MAT 7:24-29"
+    ],
+    [
+     "MAT 25:14-30"
+    ]
+   ]
+  },
+  {
+   "id": "james",
+   "category": "books",
+   "title": "James: Faith in Action",
+   "summary": "Practical wisdom for steady, lived-out faith in five days.",
+   "colors": [
+    "4A3C31",
+    "B3926D"
+   ],
+   "days": [
+    [
+     "JAS 1"
+    ],
+    [
+     "JAS 2"
+    ],
+    [
+     "JAS 3"
+    ],
+    [
+     "JAS 4"
+    ],
+    [
+     "JAS 5"
+    ]
+   ]
+  },
+  {
+   "id": "philippians",
+   "category": "books",
+   "title": "Philippians: Joy in Every Season",
+   "summary": "Paul's letter of resilient joy, read in four days.",
+   "colors": [
+    "5A4338",
+    "C9A27E"
+   ],
+   "days": [
+    [
+     "PHP 1"
+    ],
+    [
+     "PHP 2"
+    ],
+    [
+     "PHP 3"
+    ],
+    [
+     "PHP 4"
+    ]
+   ]
+  },
+  {
+   "id": "ephesians",
+   "category": "books",
+   "title": "Ephesians: Rooted in Grace",
+   "summary": "Who you are in Christ and how to walk in love, in six days.",
+   "colors": [
+    "2E3E4A",
+    "7D9AA8"
+   ],
+   "days": [
+    [
+     "EPH 1"
+    ],
+    [
+     "EPH 2"
+    ],
+    [
+     "EPH 3"
+    ],
+    [
+     "EPH 4"
+    ],
+    [
+     "EPH 5"
+    ],
+    [
+     "EPH 6"
+    ]
+   ]
+  },
+  {
+   "id": "colossians",
+   "category": "books",
+   "title": "Colossians: Christ Above All",
+   "summary": "Set your mind on the supremacy of Christ in four days.",
+   "colors": [
+    "35324A",
+    "8F86A8"
+   ],
+   "days": [
+    [
+     "COL 1"
+    ],
+    [
+     "COL 2"
+    ],
+    [
+     "COL 3"
+    ],
+    [
+     "COL 4"
+    ]
+   ]
+  },
+  {
+   "id": "galatians",
+   "category": "books",
+   "title": "Galatians: Freedom in Christ",
+   "summary": "Grace over performance, and life by the Spirit in six days.",
+   "colors": [
+    "3A4738",
+    "8EA382"
+   ],
+   "days": [
+    [
+     "GAL 1"
+    ],
+    [
+     "GAL 2"
+    ],
+    [
+     "GAL 3"
+    ],
+    [
+     "GAL 4"
+    ],
+    [
+     "GAL 5"
+    ],
+    [
+     "GAL 6"
+    ]
+   ]
+  },
+  {
+   "id": "hebrews",
+   "category": "books",
+   "title": "Hebrews: Eyes on Jesus",
+   "summary": "Why Jesus is greater, chapter by chapter in thirteen days.",
+   "colors": [
+    "3D3431",
+    "9E8476"
+   ],
+   "days": [
+    [
+     "HEB 1"
+    ],
+    [
+     "HEB 2"
+    ],
+    [
+     "HEB 3"
+    ],
+    [
+     "HEB 4"
+    ],
+    [
+     "HEB 5"
+    ],
+    [
+     "HEB 6"
+    ],
+    [
+     "HEB 7"
+    ],
+    [
+     "HEB 8"
+    ],
+    [
+     "HEB 9"
+    ],
+    [
+     "HEB 10"
+    ],
+    [
+     "HEB 11"
+    ],
+    [
+     "HEB 12"
+    ],
+    [
+     "HEB 13"
+    ]
+   ]
+  },
+  {
+   "id": "1peter",
+   "category": "books",
+   "title": "1 Peter: Living Hope",
+   "summary": "Standing firm with gentle hope in a restless world.",
+   "colors": [
+    "2F4047",
+    "7E9BA3"
+   ],
+   "days": [
+    [
+     "1PE 1"
+    ],
+    [
+     "1PE 2"
+    ],
+    [
+     "1PE 3"
+    ],
+    [
+     "1PE 4"
+    ],
+    [
+     "1PE 5"
+    ]
+   ]
+  },
+  {
+   "id": "1john",
+   "category": "books",
+   "title": "1 John: Walking in the Light",
+   "summary": "Assurance, truth, and love that casts out fear.",
+   "colors": [
+    "4D353C",
+    "B5848F"
+   ],
+   "days": [
+    [
+     "1JN 1"
+    ],
+    [
+     "1JN 2"
+    ],
+    [
+     "1JN 3"
+    ],
+    [
+     "1JN 4"
+    ],
+    [
+     "1JN 5"
+    ]
+   ]
+  },
+  {
+   "id": "ruth",
+   "category": "books",
+   "title": "Ruth: Steadfast Kindness",
+   "summary": "Redemption in ordinary faithfulness, over four days.",
+   "colors": [
+    "524634",
+    "C4AC82"
+   ],
+   "days": [
+    [
+     "RUT 1"
+    ],
+    [
+     "RUT 2"
+    ],
+    [
+     "RUT 3"
+    ],
+    [
+     "RUT 4"
+    ]
+   ]
+  },
+  {
+   "id": "jonah",
+   "category": "books",
+   "title": "Jonah: Relentless Mercy",
+   "summary": "God's compassion for running prophets and distant cities.",
+   "colors": [
+    "2A424D",
+    "6E99A8"
+   ],
+   "days": [
+    [
+     "JON 1"
+    ],
+    [
+     "JON 2"
+    ],
+    [
+     "JON 3"
+    ],
+    [
+     "JON 4"
+    ]
+   ]
+  },
+  {
+   "id": "ecclesiastes",
+   "category": "books",
+   "title": "Ecclesiastes",
+   "summary": "Honest reflections on time, work, and what endures.",
+   "colors": [
+    "3E3D3A",
+    "8C8980"
+   ],
+   "days": [
+    [
+     "ECC 1"
+    ],
+    [
+     "ECC 2"
+    ],
+    [
+     "ECC 3"
+    ],
+    [
+     "ECC 4"
+    ],
+    [
+     "ECC 5"
+    ],
+    [
+     "ECC 6"
+    ],
+    [
+     "ECC 7"
+    ],
+    [
+     "ECC 8"
+    ],
+    [
+     "ECC 9"
+    ],
+    [
+     "ECC 10"
+    ],
+    [
+     "ECC 11"
+    ],
+    [
+     "ECC 12"
+    ]
+   ]
+  },
+  {
+   "id": "daniel",
+   "category": "books",
+   "title": "Daniel: Faithful in Exile",
+   "summary": "Quiet courage and prayer when culture pulls the other way.",
+   "colors": [
+    "3B3345",
+    "9A88AB"
+   ],
+   "days": [
+    [
+     "DAN 1"
+    ],
+    [
+     "DAN 2"
+    ],
+    [
+     "DAN 3"
+    ],
+    [
+     "DAN 4"
+    ],
+    [
+     "DAN 5"
+    ],
+    [
+     "DAN 6"
+    ],
+    [
+     "DAN 7"
+    ],
+    [
+     "DAN 8"
+    ],
+    [
+     "DAN 9"
+    ],
+    [
+     "DAN 10"
+    ],
+    [
+     "DAN 11"
+    ],
+    [
+     "DAN 12"
+    ]
+   ]
+  },
+  {
+   "id": "wisdom",
+   "category": "seasons",
+   "title": "Wisdom for Decisions",
+   "summary": "Seven days of asking God for clarity before choosing your path.",
+   "colors": [
+    "3A443E",
+    "99A894"
+   ],
+   "days": [
+    [
+     "JAS 1:1-8"
+    ],
+    [
+     "PRO 3:1-12"
+    ],
+    [
+     "PRO 11:1-14"
+    ],
+    [
+     "PSA 25:1-15"
+    ],
+    [
+     "PSA 119:97-112"
+    ],
+    [
+     "COL 3:12-17"
+    ],
+    [
+     "MAT 7:24-29"
+    ]
+   ]
+  },
+  {
+   "id": "work",
+   "category": "seasons",
+   "title": "Work & Vocation",
+   "summary": "Seeing daily labor, craft, and calling as service to God.",
+   "colors": [
+    "4A4035",
+    "AD9980"
+   ],
+   "days": [
+    [
+     "GEN 2:4-15"
+    ],
+    [
+     "COL 3:22-24"
+    ],
+    [
+     "PRO 16:1-9"
+    ],
+    [
+     "ECC 3:9-15"
+    ],
+    [
+     "MAT 25:14-30"
+    ]
+   ]
+  },
+  {
+   "id": "gratitude",
+   "category": "seasons",
+   "title": "A Week of Gratitude",
+   "summary": "Seven days of slowing down to notice and give thanks.",
+   "colors": [
+    "59452C",
+    "C9A86C"
+   ],
+   "days": [
+    [
+     "PSA 100"
+    ],
+    [
+     "PSA 103"
+    ],
+    [
+     "PSA 136"
+    ],
+    [
+     "1TH 5:12-24"
+    ],
+    [
+     "PHP 4:10-19"
+    ],
+    [
+     "LUK 17:11-19"
+    ],
+    [
+     "PSA 145"
+    ]
+   ]
+  },
+  {
+   "id": "marriage-family",
+   "category": "seasons",
+   "title": "Marriage & Home",
+   "summary": "Five passages on covenant love, patience, and building a peaceful home.",
+   "colors": [
+    "573E42",
+    "BA9396"
+   ],
+   "days": [
+    [
+     "GEN 2:18-25"
+    ],
+    [
+     "1CO 13:1-13"
+    ],
+    [
+     "EPH 5:21-33"
+    ],
+    [
+     "COL 3:18-21"
+    ],
+    [
+     "PSA 127"
+    ]
+   ]
+  },
+  {
+   "id": "doubt",
+   "category": "seasons",
+   "title": "Honest Questions & Doubt",
+   "summary": "Bringing unfiltered questions to a patient Savior.",
+   "colors": [
+    "323A45",
+    "7B8899"
+   ],
+   "days": [
+    [
+     "MRK 9:14-29"
+    ],
+    [
+     "PSA 73"
+    ],
+    [
+     "HAB 1:1-4",
+     "HAB 3:17-19"
+    ],
+    [
+     "JHN 20:24-29"
+    ],
+    [
+     "JUD 1:17-25"
+    ]
+   ]
+  },
+  {
+   "id": "holy-week",
+   "category": "seasons",
+   "title": "Holy Week",
+   "summary": "Walk with Jesus from Palm Sunday to the empty tomb in seven days.",
+   "colors": [
+    "3D2B35",
+    "9E7682"
+   ],
+   "days": [
+    [
+     "MAT 21:1-17"
+    ],
+    [
+     "MRK 11:12-25"
+    ],
+    [
+     "MAT 22:34-46"
+    ],
+    [
+     "MAT 26:1-16"
+    ],
+    [
+     "JHN 13:1-35"
+    ],
+    [
+     "JHN 19:1-42"
+    ],
+    [
+     "LUK 24:1-35"
+    ]
+   ]
+  },
+  {
+   "id": "advent",
+   "category": "seasons",
+   "title": "Advent: Waiting for the Light",
+   "summary": "Twenty-five days tracing the promise of Christ from Eden to Bethlehem.",
+   "colors": [
+    "232F42",
+    "C4A162"
+   ],
+   "days": [
+    [
+     "GEN 3:1-15"
+    ],
+    [
+     "GEN 12:1-9"
+    ],
+    [
+     "GEN 22:1-18"
+    ],
+    [
+     "NUM 24:15-19"
+    ],
+    [
+     "DEU 18:15-19"
+    ],
+    [
+     "2SA 7:8-17"
+    ],
+    [
+     "PSA 2"
+    ],
+    [
+     "PSA 72"
+    ],
+    [
+     "ISA 7:10-14"
+    ],
+    [
+     "ISA 9:1-7"
+    ],
+    [
+     "ISA 11:1-10"
+    ],
+    [
+     "ISA 40:1-11"
+    ],
+    [
+     "ISA 53"
+    ],
+    [
+     "ISA 61:1-11"
+    ],
+    [
+     "JER 23:5-6"
+    ],
+    [
+     "MIC 5:2-5"
+    ],
+    [
+     "ZEC 9:9-10"
+    ],
+    [
+     "MAL 3:1-4"
+    ],
+    [
+     "LUK 1:5-25"
+    ],
+    [
+     "LUK 1:26-38"
+    ],
+    [
+     "LUK 1:39-56"
+    ],
+    [
+     "MAT 1:18-25"
+    ],
+    [
+     "LUK 2:1-20"
+    ],
+    [
+     "MAT 2:1-12"
+    ],
+    [
+     "JHN 1:1-18"
+    ]
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "love",
+   "title": "Love",
+   "color": "B8664F",
+   "verses": [
+    "1CO 13:4-7",
+    "JHN 3:16",
+    "ROM 5:8",
+    "1JN 4:7-12",
+    "ROM 8:38-39",
+    "ZEP 3:17",
+    "1JN 3:1"
+   ]
+  },
+  {
+   "id": "hope",
+   "title": "Hope",
+   "color": "4F6D85",
+   "verses": [
+    "ROM 15:13",
+    "JER 29:11",
+    "LAM 3:22-24",
+    "HEB 6:19",
+    "ROM 5:3-5",
+    "PSA 42:11",
+    "ISA 40:31"
+   ]
+  },
+  {
+   "id": "peace",
+   "title": "Peace",
+   "color": "5F7F6B",
+   "verses": [
+    "JHN 14:27",
+    "PHP 4:6-7",
+    "ISA 26:3",
+    "NUM 6:24-26",
+    "COL 3:15",
+    "JHN 16:33",
+    "PSA 4:8"
+   ]
+  },
+  {
+   "id": "anxiety",
+   "title": "Anxiety",
+   "color": "76688E",
+   "verses": [
+    "1PE 5:7",
+    "MAT 6:34",
+    "PSA 94:19",
+    "PSA 55:22",
+    "ISA 41:10",
+    "PHP 4:6-7",
+    "PSA 56:3-4"
+   ]
+  },
+  {
+   "id": "healing",
+   "title": "Healing",
+   "color": "4E7F82",
+   "verses": [
+    "PSA 147:3",
+    "JER 17:14",
+    "ISA 53:5",
+    "JAS 5:14-16",
+    "PSA 103:2-4",
+    "PSA 34:18",
+    "PSA 30:2"
+   ]
+  },
+  {
+   "id": "strength",
+   "title": "Strength",
+   "color": "8C6A3F",
+   "verses": [
+    "ISA 40:29-31",
+    "PHP 4:13",
+    "2CO 12:9-10",
+    "PSA 46:1-3",
+    "NEH 8:10",
+    "EPH 6:10",
+    "JOS 1:9"
+   ]
+  },
+  {
+   "id": "grief",
+   "title": "Grief",
+   "color": "5A5F6B",
+   "verses": [
+    "MAT 5:4",
+    "PSA 34:18",
+    "REV 21:4",
+    "JHN 11:25-26",
+    "1TH 4:13-14",
+    "2CO 1:3-4",
+    "PSA 30:5"
+   ]
+  },
+  {
+   "id": "joy",
+   "title": "Joy",
+   "color": "B3813A",
+   "verses": [
+    "NEH 8:10",
+    "PSA 16:11",
+    "PHP 4:4",
+    "JHN 15:11",
+    "JAS 1:2-3",
+    "PSA 118:24",
+    "HAB 3:17-18"
+   ]
+  },
+  {
+   "id": "forgiveness",
+   "title": "Forgiveness",
+   "color": "7F5A6B",
+   "verses": [
+    "1JN 1:9",
+    "EPH 4:32",
+    "COL 3:13",
+    "PSA 103:10-12",
+    "MAT 6:14-15",
+    "ISA 1:18",
+    "MIC 7:18-19"
+   ]
+  },
+  {
+   "id": "rest",
+   "title": "Rest",
+   "color": "6B7D96",
+   "verses": [
+    "MAT 11:28-30",
+    "PSA 23:1-3",
+    "PSA 62:1-2",
+    "EXO 33:14",
+    "HEB 4:9-10",
+    "PSA 127:2",
+    "MRK 6:31"
+   ]
+  },
+  {
+   "id": "fear",
+   "title": "Fear",
+   "color": "6E5C4E",
+   "verses": [
+    "ISA 41:10",
+    "JOS 1:9",
+    "2TI 1:7",
+    "PSA 27:1",
+    "PSA 23:4",
+    "1JN 4:18",
+    "DEU 31:6"
+   ]
+  },
+  {
+   "id": "anger",
+   "title": "Anger",
+   "color": "9A5446",
+   "verses": [
+    "JAS 1:19-20",
+    "EPH 4:26-27",
+    "PRO 15:1",
+    "PSA 37:8",
+    "PRO 29:11",
+    "COL 3:8",
+    "EPH 4:31-32"
+   ]
+  }
+ ]
+}
